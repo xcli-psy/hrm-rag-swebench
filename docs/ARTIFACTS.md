@@ -53,3 +53,15 @@ python scripts/verify_delivery.py --project-root .
 - BM25 retrieval hash 与冻结记录一致。
 
 `artifact_manifest.json` 使用相对路径，因此可在不同实例根目录中复核。
+
+<!-- BEGIN PUBLIC PARTIAL RELEASE -->
+## 公开部分 Artifact Release
+
+- Release：`artifacts-49bf983-partial-20260723`
+- 文件：`hrm-rag-artifacts-49bf983-partial-20260723.tar.gz`
+- 大小：约 118 MiB
+- SHA256：`42e4dc427b9ea16dfe6aed4001efa1b8843195d022a2f606962b02646a70c870`
+- 地址：`https://github.com/xcli-psy/hrm-rag-swebench/releases/tag/artifacts-49bf983-partial-20260723`
+
+这是部分交付：包含 5 个 repository snapshot、BM25/CodeRankEmbed pilot artifact 和冻结 retrieval；不包含 HRM checkpoint，SWE-bench Verified 本地数据快照当前为空。
+<!-- END PUBLIC PARTIAL RELEASE -->

@@ -1,0 +1,27 @@
+name: lightweight-smoke
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax-and-readiness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile project Python files
+        run: python -m compileall -q scripts src
+
+      - name: Check restoration script syntax
+        run: bash -n scripts/restore_public_release.sh
+
+      - name: Generate non-strict readiness report
+        run: python scripts/audit_pilot_readiness.py --project-root .
