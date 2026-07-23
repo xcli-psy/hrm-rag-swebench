@@ -1,0 +1,75 @@
+{
+  "artifacts": {
+    "gold_files_path": "/root/autodl-tmp/hrm-rag-work/data/swebench_verified_retrieval_pilot/pilot_gold_files.eval_only.jsonl",
+    "gold_files_sha256": "0120277dde570da62a96bb4c7c28f1b8f438de3603dc2810198004f96d58f362",
+    "safe_instances_path": "/root/autodl-tmp/hrm-rag-work/data/swebench_verified_retrieval_pilot/pilot_instances.safe.jsonl",
+    "safe_instances_sha256": "3727ad0f937b58d72b0726350b652cafe216f2635f9fc02be4e47c501452fefd"
+  },
+  "created_at": "2026-07-22T12:49:13.269356+00:00",
+  "dataset": {
+    "dataset_id": "SWE-bench/SWE-bench_Verified",
+    "requested_revision": null,
+    "source_instance_count": 500,
+    "split": "test"
+  },
+  "instances": [
+    {
+      "base_commit": "3dd06a46750d174f821df5377996f493f1af4ebb",
+      "gold_path_count": 1,
+      "instance_id": "matplotlib__matplotlib-26466",
+      "pilot_index": 0,
+      "repo": "matplotlib/matplotlib",
+      "selection_hash": "00a30d2a9cb6cba1f532e8b7302558000260d93540052582c09bbe4d657cb812"
+    },
+    {
+      "base_commit": "c935e1d106743efd5bf0705fbeedbd18fadff4dc",
+      "gold_path_count": 1,
+      "instance_id": "sympy__sympy-13852",
+      "pilot_index": 1,
+      "repo": "sympy/sympy",
+      "selection_hash": "017db9c5af2f0b487729d3a1389f93187984aaf667244c38845a270bd56ea1b0"
+    },
+    {
+      "base_commit": "37c5b8c07be104fd5288cd87f101e48cb7a40298",
+      "gold_path_count": 1,
+      "instance_id": "django__django-15863",
+      "pilot_index": 2,
+      "repo": "django/django",
+      "selection_hash": "01c7d207f43ec2ffaa42b6dd24300d8c857ae6c0bac85c16b5a64414a819417a"
+    },
+    {
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "gold_path_count": 1,
+      "instance_id": "pytest-dev__pytest-10051",
+      "pilot_index": 3,
+      "repo": "pytest-dev/pytest",
+      "selection_hash": "0203bc72a292a37c1f5f41230abb5281fd8e0f787712bdee0f41569a536280d1"
+    },
+    {
+      "base_commit": "232dbe41c5250eb7d559d40438c4743483e95f15",
+      "gold_path_count": 1,
+      "instance_id": "sphinx-doc__sphinx-9658",
+      "pilot_index": 4,
+      "repo": "sphinx-doc/sphinx",
+      "selection_hash": "0542c7b49e2af18a1311770b8e0eb3694eb225fb266553d6d8467a827eeb6929"
+    }
+  ],
+  "schema_version": "retrieval_pilot_selection.v1",
+  "selection": {
+    "excluded_instance_ids": [
+      "sympy__sympy-20590"
+    ],
+    "gold_length_independent": true,
+    "max_instances_per_repo": 1,
+    "method": "ascending SHA256 of 'hrm-rag-retrieval-pilot-v1\\n' + instance_id",
+    "performance_independent": true,
+    "pilot_size": 5
+  },
+  "status": "frozen",
+  "usage_policy": {
+    "eligible_for_final_unbiased_score": false,
+    "may_be_used_for_formal_hyperparameter_tuning": false,
+    "may_be_used_for_pipeline_debugging": true,
+    "purpose": "engineering retrieval pilot"
+  }
+}

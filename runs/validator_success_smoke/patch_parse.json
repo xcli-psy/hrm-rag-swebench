@@ -1,0 +1,35 @@
+{
+  "schema_version": "patch_parse.v1",
+  "instance_id": "sympy__sympy-20590",
+  "status": "parsed",
+  "source_model_run_schema": "model_run.v1",
+  "source_model_name_or_path": "synthetic/validator-success-fixture",
+  "source_model_revision": null,
+  "source_raw_output_sha256": "55f54c2fb63e26dfcf28548c5388aad63d86ddf1bf5b72ac09b6382840ef3422",
+  "parser_name": "unified_diff_patch_parser",
+  "parser_version": "1.0",
+  "candidate_count": 1,
+  "extraction_method": "markdown_fence:diff",
+  "model_patch": "diff --git a/sympy/utilities/decorator.py b/sympy/utilities/decorator.py\n--- a/sympy/utilities/decorator.py\n+++ b/sympy/utilities/decorator.py\n@@ -1,4 +1,4 @@\n-\"\"\"Useful utility decorators. \"\"\"\n+\"\"\"Useful utility decorators.\"\"\"\n \n import sys\n import types\n",
+  "model_patch_sha256": "07da2ab5b677e80d9b7ce6605db89c1866ae77fc268eddf1305e2aec6090293d",
+  "unified_diff_parseable": true,
+  "detected_files": [
+    "sympy/utilities/decorator.py"
+  ],
+  "warnings": [],
+  "metadata": {
+    "generation_hit_limit": false,
+    "generated_token_count": 64,
+    "max_new_tokens": 1024,
+    "unidiff_error": null,
+    "parsed_file_count": 1,
+    "parsed_hunk_count": 1,
+    "newline_normalization": "LF",
+    "run_stage": "validator_success_smoke_test",
+    "artifact_status": "synthetic_fixture",
+    "synthetic_patch": true,
+    "not_a_model_prediction": true,
+    "eligible_for_final_experiment": false
+  },
+  "error": null
+}

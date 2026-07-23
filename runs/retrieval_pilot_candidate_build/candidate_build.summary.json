@@ -1,0 +1,56 @@
+{
+  "schema_version": "retrieval_pilot_candidate_build_summary.v1",
+  "created_at": "2026-07-22T14:24:07.345004+00:00",
+  "safe_manifest": "data/swebench_verified_retrieval_pilot/pilot_instances.safe.jsonl",
+  "safe_manifest_sha256": "3727ad0f937b58d72b0726350b652cafe216f2635f9fc02be4e47c501452fefd",
+  "gold_manifest": "data/swebench_verified_retrieval_pilot/pilot_gold_files.eval_only.jsonl",
+  "gold_manifest_sha256": "0120277dde570da62a96bb4c7c28f1b8f438de3603dc2810198004f96d58f362",
+  "repository_manifest": "runs/retrieval_pilot_repository_preparation/repository_preparation.jsonl",
+  "repository_manifest_sha256": "799337df7c03350d5ad89d292824e1d744766401f9df2d6402d242cd58306b8c",
+  "candidate_builder": "scripts/build_coderankembed_candidate_manifest.py",
+  "candidate_builder_sha256": "61b4bcccf2d132596d874ea1053224201ec18276daca9fa91454e743573c7eb4",
+  "instance_count": 5,
+  "success_count": 5,
+  "failed_count": 0,
+  "all_success": true,
+  "bm25_root": "artifacts/bm25_pilot",
+  "coderankembed_root": "artifacts/coderankembed_pilot",
+  "result_manifest": "runs/retrieval_pilot_candidate_build/candidate_build.jsonl",
+  "instances": [
+    {
+      "instance_id": "django__django-15863",
+      "status": "success",
+      "candidate_count": 858,
+      "bm25_documents_path": "artifacts/bm25_pilot/django__django-15863/documents.jsonl",
+      "coderankembed_output_dir": "artifacts/coderankembed_pilot/django__django-15863"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26466",
+      "status": "success",
+      "candidate_count": 768,
+      "bm25_documents_path": "artifacts/bm25_pilot/matplotlib__matplotlib-26466/documents.jsonl",
+      "coderankembed_output_dir": "artifacts/coderankembed_pilot/matplotlib__matplotlib-26466"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10051",
+      "status": "success",
+      "candidate_count": 89,
+      "bm25_documents_path": "artifacts/bm25_pilot/pytest-dev__pytest-10051/documents.jsonl",
+      "coderankembed_output_dir": "artifacts/coderankembed_pilot/pytest-dev__pytest-10051"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9658",
+      "status": "success",
+      "candidate_count": 184,
+      "bm25_documents_path": "artifacts/bm25_pilot/sphinx-doc__sphinx-9658/documents.jsonl",
+      "coderankembed_output_dir": "artifacts/coderankembed_pilot/sphinx-doc__sphinx-9658"
+    },
+    {
+      "instance_id": "sympy__sympy-13852",
+      "status": "success",
+      "candidate_count": 678,
+      "bm25_documents_path": "artifacts/bm25_pilot/sympy__sympy-13852/documents.jsonl",
+      "coderankembed_output_dir": "artifacts/coderankembed_pilot/sympy__sympy-13852"
+    }
+  ]
+}

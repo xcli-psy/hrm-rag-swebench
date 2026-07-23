@@ -1,0 +1,15 @@
+# 每行一个项目根目录下的相对路径。
+# 不存在的路径会记录为 missing，不会使清单生成失败。
+
+artifacts/repository_snapshots
+artifacts/bm25_pilot
+artifacts/coderankembed_pilot
+runs/bm25_pilot_freeze/retrieval
+data/external/swebench_verified_hf_snapshot
+
+# 请按实际情况取消注释或添加 HRM checkpoint 路径：
+# models/hrm-code
+# checkpoints/hrm-code
+
+# HRM checkpoint 约定恢复路径；当前缺失，待队友迁移
+models/hrm-code

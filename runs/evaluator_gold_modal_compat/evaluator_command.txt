@@ -1,0 +1,1 @@
+python ../../scripts/run_swebench_modal_compat.py   --dataset_name SWE-bench/SWE-bench_Verified   --predictions_path gold   --instance_ids sympy__sympy-20590   --timeout 1800   --run_id gold-modal-compat-sympy-20590-20260720T221029   --modal true

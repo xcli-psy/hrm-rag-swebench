@@ -1,0 +1,1225 @@
+{
+  "schema_version": "hrm_rag_artifact_manifest.v1",
+  "created_at": "2026-07-23T07:22:59.264177+00:00",
+  "artifact_count": 6,
+  "present_count": 5,
+  "missing_count": 1,
+  "unsupported_count": 0,
+  "total_size_bytes": 158164405,
+  "artifacts": [
+    {
+      "relative_path": "artifacts/repository_snapshots",
+      "exists": true,
+      "status": "present",
+      "kind": "directory",
+      "file_count": 111,
+      "size_bytes": 93820793,
+      "directory_manifest_sha256": "9e6bee38ced36b7ef36af1890b4fe73a927789abb08f2bbace43e4f05f7e34fa",
+      "files": [
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/snapshot.json",
+          "size_bytes": 1091,
+          "sha256": "3bcc5cbc057415ea053de1f20e44b2a66bd9641b430eed5ad13cf47a45f1eb58"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/HEAD",
+          "size_bytes": 54,
+          "sha256": "e2728fa6785c4f6cfea58987d7cc9bfe55827b6ce5025523731e7a0efefae775"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/config",
+          "size_bytes": 191,
+          "sha256": "49c7cd042d6a4875b3e0f26de88f190f62e5f9702a34a2d3ca4a223d028748d7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/description",
+          "size_bytes": 73,
+          "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/applypatch-msg.sample",
+          "size_bytes": 478,
+          "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/commit-msg.sample",
+          "size_bytes": 896,
+          "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/fsmonitor-watchman.sample",
+          "size_bytes": 4655,
+          "sha256": "f3c0228d8e827f1c5260ac59fdd92c3d425c46e54711ef713c5a54ae0a4db2b4"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/post-update.sample",
+          "size_bytes": 189,
+          "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/pre-applypatch.sample",
+          "size_bytes": 424,
+          "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/pre-commit.sample",
+          "size_bytes": 1643,
+          "sha256": "f9af7d95eb1231ecf2eba9770fedfa8d4797a12b02d7240e98d568201251244a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/pre-merge-commit.sample",
+          "size_bytes": 416,
+          "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/pre-push.sample",
+          "size_bytes": 1374,
+          "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/pre-rebase.sample",
+          "size_bytes": 4898,
+          "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/pre-receive.sample",
+          "size_bytes": 544,
+          "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/prepare-commit-msg.sample",
+          "size_bytes": 1492,
+          "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/push-to-checkout.sample",
+          "size_bytes": 2783,
+          "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/hooks/update.sample",
+          "size_bytes": 3650,
+          "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/info/exclude",
+          "size_bytes": 240,
+          "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/objects/pack/pack-bf5ddf33ebef80b219848bc87cbb72c0c16e67f6.idx",
+          "size_bytes": 254052,
+          "sha256": "82af7f90fbbe49117fbc83ef2457e4821e48fe1e540a189c5535bc42dd7c820d"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/objects/pack/pack-bf5ddf33ebef80b219848bc87cbb72c0c16e67f6.pack",
+          "size_bytes": 11401310,
+          "sha256": "e66a011ff7cd67588eacc5b2cbaae514b7baa185f6fca4100b8bb9e95dba29d0"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/packed-refs",
+          "size_bytes": 136,
+          "sha256": "0c5ac9287a248aa5857571a2f9a64d11f4161f672d23bf8d7c135d1e39ffa272"
+        },
+        {
+          "path": "artifacts/repository_snapshots/django__django-15863/source.git/shallow",
+          "size_bytes": 41,
+          "sha256": "a96d8cdbae8e333f98770c4d0c88623b9167396a7302bbb5b3247a0a2ff0bae3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/snapshot.json",
+          "size_bytes": 1123,
+          "sha256": "51acaf21463211bc7ab9bebc8459cb63a28d3a61b3b8b509c755b2bf224ef69e"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.bundle",
+          "size_bytes": 35084372,
+          "sha256": "64677277c902ae583e9a194bf1928ff9fcccd5de11539e10ea7b246f38102251"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/HEAD",
+          "size_bytes": 62,
+          "sha256": "4573aa9c256f28ad65ec530bcac8774909a88c3658deb4fce0b655f05bc0c500"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/config",
+          "size_bytes": 199,
+          "sha256": "6220ad65778854b912df7a0b539d82199ff5c12bbd0410e803342b8be4ae86ab"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/description",
+          "size_bytes": 73,
+          "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/applypatch-msg.sample",
+          "size_bytes": 478,
+          "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/commit-msg.sample",
+          "size_bytes": 896,
+          "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/fsmonitor-watchman.sample",
+          "size_bytes": 4655,
+          "sha256": "f3c0228d8e827f1c5260ac59fdd92c3d425c46e54711ef713c5a54ae0a4db2b4"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/post-update.sample",
+          "size_bytes": 189,
+          "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/pre-applypatch.sample",
+          "size_bytes": 424,
+          "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/pre-commit.sample",
+          "size_bytes": 1643,
+          "sha256": "f9af7d95eb1231ecf2eba9770fedfa8d4797a12b02d7240e98d568201251244a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/pre-merge-commit.sample",
+          "size_bytes": 416,
+          "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/pre-push.sample",
+          "size_bytes": 1374,
+          "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/pre-rebase.sample",
+          "size_bytes": 4898,
+          "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/pre-receive.sample",
+          "size_bytes": 544,
+          "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/prepare-commit-msg.sample",
+          "size_bytes": 1492,
+          "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/push-to-checkout.sample",
+          "size_bytes": 2783,
+          "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/hooks/update.sample",
+          "size_bytes": 3650,
+          "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/info/exclude",
+          "size_bytes": 240,
+          "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/objects/pack/pack-b7f49cfc21f143499b2c3712f63b2fa168521312.idx",
+          "size_bytes": 129452,
+          "sha256": "9b9b7c8cdedc5ce31ed08dde4acd3a482db40eb7ba76b779bd3a371a89644c28"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/objects/pack/pack-b7f49cfc21f143499b2c3712f63b2fa168521312.pack",
+          "size_bytes": 35084262,
+          "sha256": "d7a7b14ff03e4a799523584791b40ea914282e541e0614abb6cca02d129eb550"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/packed-refs",
+          "size_bytes": 144,
+          "sha256": "13511375b88a249b3ddfae8952e94a0c13d7d01ef7fd25e1fb1339565f75f1e8"
+        },
+        {
+          "path": "artifacts/repository_snapshots/matplotlib__matplotlib-26466/source.git/shallow",
+          "size_bytes": 41,
+          "sha256": "ecac13b9455019b17d88410194a48476b808173ff2b2c6f83252448ba7387892"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/snapshot.json",
+          "size_bytes": 1106,
+          "sha256": "cb371307485538c1e945a00a079d02b7f29b9075971d673cb42f411716cddcb7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/HEAD",
+          "size_bytes": 58,
+          "sha256": "88e3feb9aa153b4571a9bf1ff74fc1e26910fb07436a013714c3a81341ee1da8"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/config",
+          "size_bytes": 195,
+          "sha256": "285aa59b87b19c8bca50beca036c11bd5c4104728afd28467369e18b4b093d40"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/description",
+          "size_bytes": 73,
+          "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/applypatch-msg.sample",
+          "size_bytes": 478,
+          "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/commit-msg.sample",
+          "size_bytes": 896,
+          "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/fsmonitor-watchman.sample",
+          "size_bytes": 4655,
+          "sha256": "f3c0228d8e827f1c5260ac59fdd92c3d425c46e54711ef713c5a54ae0a4db2b4"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/post-update.sample",
+          "size_bytes": 189,
+          "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/pre-applypatch.sample",
+          "size_bytes": 424,
+          "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/pre-commit.sample",
+          "size_bytes": 1643,
+          "sha256": "f9af7d95eb1231ecf2eba9770fedfa8d4797a12b02d7240e98d568201251244a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/pre-merge-commit.sample",
+          "size_bytes": 416,
+          "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/pre-push.sample",
+          "size_bytes": 1374,
+          "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/pre-rebase.sample",
+          "size_bytes": 4898,
+          "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/pre-receive.sample",
+          "size_bytes": 544,
+          "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/prepare-commit-msg.sample",
+          "size_bytes": 1492,
+          "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/push-to-checkout.sample",
+          "size_bytes": 2783,
+          "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/hooks/update.sample",
+          "size_bytes": 3650,
+          "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/info/exclude",
+          "size_bytes": 240,
+          "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/objects/pack/pack-01ab5bac5c9a2ba7d12840334c153e3b5a19f570.idx",
+          "size_bytes": 18488,
+          "sha256": "9563f9b45551c45f4044b499b4c1744b7fe65e60fa2dcb45793b6284c3da2b1a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/objects/pack/pack-01ab5bac5c9a2ba7d12840334c153e3b5a19f570.pack",
+          "size_bytes": 1381930,
+          "sha256": "2aaeeac89c251c6b27d9b2ae2774396ed3d0e1cb261d24a6b042b6d17fd2850a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/packed-refs",
+          "size_bytes": 140,
+          "sha256": "39d3ce9eb9304172da0f5ce64c2b6b53e0c2d5c5e23b75ddad6683ca1b7b314d"
+        },
+        {
+          "path": "artifacts/repository_snapshots/pytest-dev__pytest-10051/source.git/shallow",
+          "size_bytes": 41,
+          "sha256": "a528f140a511c24570e1481f2d37080bca4ba35507a88a6ccbe87d59439e4477"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/snapshot.json",
+          "size_bytes": 1103,
+          "sha256": "5f6e501c27588f577a8314fb8de3d8ce518eb12e29f0f3512ed0bfd5ba7dc873"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/HEAD",
+          "size_bytes": 57,
+          "sha256": "90b64d9ece9108e9334cfebef646fa745e76d4ed8f246d2958695785669087f3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/config",
+          "size_bytes": 194,
+          "sha256": "117db3daeff5f4083f1ecfab38eb30473e4ecaa384367ad455923db514075417"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/description",
+          "size_bytes": 73,
+          "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/applypatch-msg.sample",
+          "size_bytes": 478,
+          "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/commit-msg.sample",
+          "size_bytes": 896,
+          "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/fsmonitor-watchman.sample",
+          "size_bytes": 4655,
+          "sha256": "f3c0228d8e827f1c5260ac59fdd92c3d425c46e54711ef713c5a54ae0a4db2b4"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/post-update.sample",
+          "size_bytes": 189,
+          "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/pre-applypatch.sample",
+          "size_bytes": 424,
+          "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/pre-commit.sample",
+          "size_bytes": 1643,
+          "sha256": "f9af7d95eb1231ecf2eba9770fedfa8d4797a12b02d7240e98d568201251244a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/pre-merge-commit.sample",
+          "size_bytes": 416,
+          "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/pre-push.sample",
+          "size_bytes": 1374,
+          "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/pre-rebase.sample",
+          "size_bytes": 4898,
+          "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/pre-receive.sample",
+          "size_bytes": 544,
+          "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/prepare-commit-msg.sample",
+          "size_bytes": 1492,
+          "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/push-to-checkout.sample",
+          "size_bytes": 2783,
+          "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/hooks/update.sample",
+          "size_bytes": 3650,
+          "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/info/exclude",
+          "size_bytes": 240,
+          "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/objects/pack/pack-730174487fac18a01f28e3c4413af2cf53344880.idx",
+          "size_bytes": 53348,
+          "sha256": "1d73f51acd0e41e900d317c19b1c99823e09f34dd35a0281868ae76a17d2b7bd"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/objects/pack/pack-730174487fac18a01f28e3c4413af2cf53344880.pack",
+          "size_bytes": 4283827,
+          "sha256": "b33e7700d45fb3d1fb04ecf11220596f92d32459eb039ef8deaa36b732d26639"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/packed-refs",
+          "size_bytes": 139,
+          "sha256": "a27d44ac6845fbadc4d7680921572b4db3f4475aac2679e8019383a8544d9fc8"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sphinx-doc__sphinx-9658/source.git/shallow",
+          "size_bytes": 41,
+          "sha256": "f065f6676fe0248d0a7552c89dfe57cb0ccb31d3411a0b990ace68b1739ae4b8"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/snapshot.json",
+          "size_bytes": 1082,
+          "sha256": "f58bf86ad72e51d62cc8bbc876a9f7aa4604a394c13baeb637dd527de6714761"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/HEAD",
+          "size_bytes": 52,
+          "sha256": "cbc96ab88116df7a538ac8a6a90b8a6b7e63b263a2792599f166f0c3d9aa4ed4"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/config",
+          "size_bytes": 189,
+          "sha256": "2e8886d4e521c3e10da36a2362d245ab28acf52d9dc0732f5470a5ef33bbedd2"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/description",
+          "size_bytes": 73,
+          "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/applypatch-msg.sample",
+          "size_bytes": 478,
+          "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/commit-msg.sample",
+          "size_bytes": 896,
+          "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/fsmonitor-watchman.sample",
+          "size_bytes": 4655,
+          "sha256": "f3c0228d8e827f1c5260ac59fdd92c3d425c46e54711ef713c5a54ae0a4db2b4"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/post-update.sample",
+          "size_bytes": 189,
+          "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/pre-applypatch.sample",
+          "size_bytes": 424,
+          "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/pre-commit.sample",
+          "size_bytes": 1643,
+          "sha256": "f9af7d95eb1231ecf2eba9770fedfa8d4797a12b02d7240e98d568201251244a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/pre-merge-commit.sample",
+          "size_bytes": 416,
+          "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/pre-push.sample",
+          "size_bytes": 1374,
+          "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/pre-rebase.sample",
+          "size_bytes": 4898,
+          "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/pre-receive.sample",
+          "size_bytes": 544,
+          "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/prepare-commit-msg.sample",
+          "size_bytes": 1492,
+          "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/push-to-checkout.sample",
+          "size_bytes": 2783,
+          "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/hooks/update.sample",
+          "size_bytes": 3650,
+          "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/info/exclude",
+          "size_bytes": 240,
+          "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/objects/pack/pack-d3761a5352337ecc51a2072867495ab6080f892a.idx",
+          "size_bytes": 46684,
+          "sha256": "98bbee725b32534ec367613c7b03243cba2413ed34c1f5f1558498e85f4dc6fd"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/objects/pack/pack-d3761a5352337ecc51a2072867495ab6080f892a.pack",
+          "size_bytes": 5956639,
+          "sha256": "aec8a44657499717a240e268d545ffce484139a74e948698eaa55ab5629a4df6"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/packed-refs",
+          "size_bytes": 134,
+          "sha256": "a459163eb8a99b97d62718c6978e8ab1c5769eac6692b3f3e5b848d79736cf8a"
+        },
+        {
+          "path": "artifacts/repository_snapshots/sympy__sympy-13852/source.git/shallow",
+          "size_bytes": 41,
+          "sha256": "efc9f2bf92dd6f2b3b9e50a4e6227ca3c37062b143dafceb62aab09b8175d5cf"
+        }
+      ]
+    },
+    {
+      "relative_path": "artifacts/bm25_pilot",
+      "exists": true,
+      "status": "present",
+      "kind": "directory",
+      "file_count": 105,
+      "size_bytes": 62908634,
+      "directory_manifest_sha256": "fdef8309af274c84a38018d2f2584b1e51fb36ecab3a0531176dd1e9c96777ee",
+      "files": [
+        {
+          "path": "artifacts/bm25_pilot/django__django-15863/documents.jsonl",
+          "size_bytes": 5444711,
+          "sha256": "28197c4a98df92f59442aa89dd4684b58284ec19155ff2acd5fd525bb32452d9"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.fdm",
+          "size_bytes": 157,
+          "sha256": "88050ce310dbefb9adcb1188e35c3f8c85c880045f68bef809a79cc162cd0519"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.fdt",
+          "size_bytes": 2335354,
+          "sha256": "63eae15a016d6ab9e081d03273a3ad1854f5d40f4590e62760f30047e3b8a53b"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.fdx",
+          "size_bytes": 273,
+          "sha256": "d21c280107d45e277597136b4b52feecdea9ef28b775408696ea60fc2e65937c"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.fnm",
+          "size_bytes": 348,
+          "sha256": "0fcdb0c6bdf01b16fba73ea8aa90be5bbc8129cbe167ffcc8b47911ed7947b57"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.nvd",
+          "size_bytes": 917,
+          "sha256": "217021c8198877876c1716c745d77c5254500b8782d7fd2c8558e3b8f35ec5f4"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.nvm",
+          "size_bytes": 103,
+          "sha256": "437bd54949dfa4116ae1202d343aafbf0c76ca376e9f15c472f7eb13aec4233e"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.si",
+          "size_bytes": 537,
+          "sha256": "91184639b31160d21aab8bfd05a2a59d92286cdc1ddcdd0e8faeea2dd51598d4"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.tvd",
+          "size_bytes": 1206315,
+          "sha256": "064d0511a7a6c5b6d16a985954608de2c16fd5bc0fcae5dfcecf4486407b208f"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.tvm",
+          "size_bytes": 163,
+          "sha256": "1eec5e50425e5bc17a4ce8dd1cc57a64174ceb762207a1a4c9e82f32f05a8667"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0.tvx",
+          "size_bytes": 533,
+          "sha256": "ae128fcceea7c2abcfef4bd6e1076091d7a029e8e00c27ddbae693bbd45dba81"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene104_0.doc",
+          "size_bytes": 179635,
+          "sha256": "44ef4ce56769a9c14b4d6b82a07670b9b5cb0829e2c17871c04dd9d7f88bb34e"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene104_0.pos",
+          "size_bytes": 517637,
+          "sha256": "fda8a24ae128b7791e3bbbf7db15d7c2fce587a1473d49f17f5e441a1e048f28"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene104_0.psm",
+          "size_bytes": 112,
+          "sha256": "5e8884d3fa2f59ff5866cbeaeffcd009c927dc18bf8082270f2358007dac328b"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene104_0.tim",
+          "size_bytes": 403620,
+          "sha256": "4dcfe7bcfde8cfc27dd991ef2360554090f6df2a16ee67a6cb25c0667b46c781"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene104_0.tip",
+          "size_bytes": 7704,
+          "sha256": "757f12021e971ef889f678752d86aaf51f2a87da4d0eec79008acac48bcf9b15"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene104_0.tmd",
+          "size_bytes": 225,
+          "sha256": "bf5fd9fd8e2e2d7c332e1e3aa2a7abdedd5f1806612437e3212ed135f22302b9"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene90_0.dvd",
+          "size_bytes": 31711,
+          "sha256": "27d725e16946a7f15eee105aed79a49fb16c857856fc66725cc767b6e9035ead"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/_0_Lucene90_0.dvm",
+          "size_bytes": 171,
+          "sha256": "96a51f25cc534dc31d06143978fcc1a1470803aa7bf53a6f52fbdd8bb0787233"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/segments_1",
+          "size_bytes": 155,
+          "sha256": "79b83c554145149e4807cb76adef148c9a98e0ecb7fea56a9261b0e6fb0747ee"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__django__django-15863/index/write.lock",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.fdm",
+          "size_bytes": 157,
+          "sha256": "f344e4455f316d57db1823ae9644258e1c5ffe6b83e1a0472f2f4fafa964fbf9"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.fdt",
+          "size_bytes": 3341992,
+          "sha256": "8a2f31dda0cb7a86832b52c8b43b2dd69e1e264465c02556f75fd78b663af23b"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.fdx",
+          "size_bytes": 336,
+          "sha256": "0c2dc6baf2e684711c15be7d037c12b899cef25af498e9affc0bbcd54451c8bf"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.fnm",
+          "size_bytes": 348,
+          "sha256": "c159c14d2fbf039ced2a0d46e7b9d5e33d432aba1a45e940e22eee905a216635"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.nvd",
+          "size_bytes": 827,
+          "sha256": "dba925f9a6d99d1c149cd847d587ccdb8d16043f669c73b11fc715cfa3c587b6"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.nvm",
+          "size_bytes": 103,
+          "sha256": "55f7ccaea585d64eb15fb104ee3826ef78de54a11d0060560119286a15bf4f92"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.si",
+          "size_bytes": 537,
+          "sha256": "73b72b97776ba0c83a01b8aadaa0122d67f20d2aa6c6a40e0205520d4f9ad6b4"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.tvd",
+          "size_bytes": 1760294,
+          "sha256": "99111b5cdae47555898e39b570a160a3739679021759b80ac3485f3666477ccd"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.tvm",
+          "size_bytes": 163,
+          "sha256": "6486932d1c99f1cfda7c97238676948d673a8c7d74af9b07d51f146a2b499340"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0.tvx",
+          "size_bytes": 572,
+          "sha256": "d1ce57607702943d9b89d4dab575fba345073f9ae66b1b4fd60a7998d3be0423"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene104_0.doc",
+          "size_bytes": 245442,
+          "sha256": "d5583f1d6415ca046e46077f8b81628ea2b015c4f0d302b316c9380590516ada"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene104_0.pos",
+          "size_bytes": 846386,
+          "sha256": "515913e36cee014b1ba06c04303bea171ada6745f1e87645973d9b259a0b5188"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene104_0.psm",
+          "size_bytes": 112,
+          "sha256": "a7a269fcb72c5584c054ceb6d8cd92488124710ab24993456d2842b6268dc2c4"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene104_0.tim",
+          "size_bytes": 534434,
+          "sha256": "f37c9569bbe093d3bc014b165359bd391140cacf22b90fc97db6d43832852eb1"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene104_0.tip",
+          "size_bytes": 9826,
+          "sha256": "8a65e3f3329d7acf21dc40f0b559b328223e03186bac2e60ce8be1b09722ac81"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene104_0.tmd",
+          "size_bytes": 236,
+          "sha256": "c93b2a0e9f5a6550b4fe3a7d988002ac8b150048d1153d9c9a550fe08f8d540e"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene90_0.dvd",
+          "size_bytes": 36891,
+          "sha256": "d86f2aea039c0ecc54d8ae8b572a4abcaed6c71d59dfe5824a3e1ee5b272a298"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/_0_Lucene90_0.dvm",
+          "size_bytes": 171,
+          "sha256": "aa570b8e570986e91613dab55440d1c367d3fa6de167133b6dcd30709447adf4"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/segments_1",
+          "size_bytes": 155,
+          "sha256": "76829ba04a24dc108dd3645797b3f3debc5651b4ec98456f8946e91246f1c4ba"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__matplotlib__matplotlib-26466/index/write.lock",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.fdm",
+          "size_bytes": 157,
+          "sha256": "e58b4126ea6a57de9e6179f5568565762cd815c7961fdccf7d0d09787a43ed82"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.fdt",
+          "size_bytes": 524323,
+          "sha256": "12b3fa67f3ab8eb385b773cf85210acb6147cef91ae2c18ebca55f9d364dcf8a"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.fdx",
+          "size_bytes": 100,
+          "sha256": "a78694866e07dbc0487d09f411f17b24c10daa2c8828cbbaad72ce0130d63437"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.fnm",
+          "size_bytes": 348,
+          "sha256": "26799d42ca5d03bc43d617b2ceb2948fdbe757181e90ae6838f0573f00d89960"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.nvd",
+          "size_bytes": 148,
+          "sha256": "331f18698db100c59c77c2a4aa01dd7d316d3f42653ff860d1d5ad3162153779"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.nvm",
+          "size_bytes": 103,
+          "sha256": "7ccb51562104f8d5cfd319f5faa3eb7e19d318c1559d2953aec6a2808296dcb5"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.si",
+          "size_bytes": 537,
+          "sha256": "1abd74dd6502995e6321810ae45012fd38a9f85a107c36359208fdb921b7e357"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.tvd",
+          "size_bytes": 265372,
+          "sha256": "82414fab31b75bc6cd3a694eebd58e6bf3fb3bdd80469b94c81a2df494d4a94f"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.tvm",
+          "size_bytes": 162,
+          "sha256": "78e236774f56b1e39e5d5f97ffa7ab7e601be846ee34c1d46468ebe88c1704a5"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0.tvx",
+          "size_bytes": 127,
+          "sha256": "de64086f8fd1c0114b2eec09a66bbac006741088ae9021d6825acd9eb5cdb708"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene104_0.doc",
+          "size_bytes": 32206,
+          "sha256": "0f50fed697ad8f85484b02f9d99b79bee737a006fe37d19995761f0f9a4199b5"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene104_0.pos",
+          "size_bytes": 124448,
+          "sha256": "36a065ca722e9d9568b518485e2ee8a707a293de37a5152b929078e7f831ec91"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene104_0.psm",
+          "size_bytes": 112,
+          "sha256": "76519917d2509bbd2eba7e1785118bd141ab87c9717bdb10b6540e5f7068b183"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene104_0.tim",
+          "size_bytes": 113749,
+          "sha256": "30d055ec941bcf3fe541cdb028da6c5f3ee6d37bb6d426a6e3627d943d8b87dd"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene104_0.tip",
+          "size_bytes": 1833,
+          "sha256": "29135c533cb38e4ed599b0029a57eff80417718ac54d02ae379eb5a4e78a5ea1"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene104_0.tmd",
+          "size_bytes": 222,
+          "sha256": "d0ce78c45ffb81452ed53afa41dc0b86266a25fa70406fd82cb3c6877721c590"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene90_0.dvd",
+          "size_bytes": 2434,
+          "sha256": "378658eab6e6d3747552b58211cee49019a912dd8109acc8626a0e247fccc86a"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/_0_Lucene90_0.dvm",
+          "size_bytes": 171,
+          "sha256": "c18565fd5b32f7d1ea9c4618b09b7c79fda1a1868209a445ea8f5cdbc4b28c77"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/segments_1",
+          "size_bytes": 155,
+          "sha256": "5fb7faf9b0de7b7c50751afdb71113577a30e0beab993d275d673d5058c9698c"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__pytest-dev__pytest-10051/index/write.lock",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.fdm",
+          "size_bytes": 157,
+          "sha256": "589d212e9edf8e2aa6cd97cc5a881aaad92f6de252e572e604e1b95ae534be55"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.fdt",
+          "size_bytes": 1121073,
+          "sha256": "d2e9c9ad1534ba5a2794e74fedd5b486614a8c290556528eda0da50346ffa9fe"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.fdx",
+          "size_bytes": 157,
+          "sha256": "66489b6c849a85676258712fab2d980db4ce67bcd8d5d9b24d2e418f267f968a"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.fnm",
+          "size_bytes": 348,
+          "sha256": "ac6054c9424fd29664daf937917bb527f2ab7e003f40f65d9136eb324e5fb6c5"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.nvd",
+          "size_bytes": 243,
+          "sha256": "42e481bf7f8c54ba23e3d7db443310f1f7f17fa5f8f161692bfdb2ee73220898"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.nvm",
+          "size_bytes": 103,
+          "sha256": "71a7f8ed350344a5b0d542a19efef8819fe0294a6df210ac841c8344a4dad9ab"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.si",
+          "size_bytes": 537,
+          "sha256": "af8099293414c8f56e7544dbba306db8ea76e175da91e674581423eee1b8c265"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.tvd",
+          "size_bytes": 573529,
+          "sha256": "61b55f6a2ca21ddb63df2a02a0429eff03f4e665cdf59a65dfd9ea33b347bdc1"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.tvm",
+          "size_bytes": 162,
+          "sha256": "0744ffa55f146950273d1b68d07c8bcdb71509f8f45ee69f936358b78fe19faa"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0.tvx",
+          "size_bytes": 192,
+          "sha256": "6306dbfb04f586ca63afbc947a6aa6dfe01a43ce3240d24deb0e8744589e2978"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene104_0.doc",
+          "size_bytes": 74791,
+          "sha256": "9bf6d71e3b74b9c7a317f602452cdb3310d190f8cfa00aade86d9279932be378"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene104_0.pos",
+          "size_bytes": 275779,
+          "sha256": "7e520cb9d45a345ac3bb61fe5fccadbc69cdbdd5c126f10fe479749fe4571610"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene104_0.psm",
+          "size_bytes": 112,
+          "sha256": "de77101841ca64cf81dafad0d96c4a2d3b8bb0a3410c95818d60c67b01c3de37"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene104_0.tim",
+          "size_bytes": 217148,
+          "sha256": "adda00c38230eff1ccf9a876e5b959f05816e90234f406c9b2944be4e084f8b5"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene104_0.tip",
+          "size_bytes": 3912,
+          "sha256": "3e22eb963073fadf3aa0dcc05de9f740268f65773d6de6e346c795452fc8047a"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene104_0.tmd",
+          "size_bytes": 233,
+          "sha256": "a8731c966d4f0f7eea4d7471a3b0ecff454a23bccd22c769621cafddeeacae13"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene90_0.dvd",
+          "size_bytes": 5020,
+          "sha256": "c3e73c95d26f67df44624dd0d96525995ba3959c6b0c2c9ae6f96c811f23d82d"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/_0_Lucene90_0.dvm",
+          "size_bytes": 171,
+          "sha256": "f1531cad4c07092e048695c3445d9cfdcbc111eefd67983166bed3d5338d6004"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/segments_1",
+          "size_bytes": 155,
+          "sha256": "9a4e050bb685f0c49ae5e49b7bbfbc100f3e887f1c0771ecceacdb69ab97c81a"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sphinx-doc__sphinx-9658/index/write.lock",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.fdm",
+          "size_bytes": 157,
+          "sha256": "789c8b5fa445da08e0f642c8f940e95e87b32e130d89d6fed8c1a54b5482a283"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.fdt",
+          "size_bytes": 6224226,
+          "sha256": "f8e82a8a487dff32da48c3ef3e23ad6c5359bc3daa6e542bdd23d04be0d0fda4"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.fdx",
+          "size_bytes": 462,
+          "sha256": "359d95b558551f72d23f18dfab475bbef5faa21f698b718d36df0acdf4b58eb5"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.fnm",
+          "size_bytes": 348,
+          "sha256": "0ba53c069f1c522dcfbf400750bc4835336619f7c1745ce0ce71b8c02341ff27"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.nvd",
+          "size_bytes": 737,
+          "sha256": "8616d1a4ee01707de9f4e767ce9e77a18112e17cd0b308ff82b000ce8d31995a"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.nvm",
+          "size_bytes": 103,
+          "sha256": "169a0a1f8125fa69c731655198ffb21fa2cdda54f508cae59206e82ded8a9944"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.si",
+          "size_bytes": 537,
+          "sha256": "2767d2e3e6cd46044959b5e436d330726483adf8ed25d1ba01259d5f6f76762c"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.tvd",
+          "size_bytes": 3823270,
+          "sha256": "632b1c66f1e95617a88031810f1e8f4fa52cf03af4351db3f7b4854fbe9f4a0e"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.tvm",
+          "size_bytes": 163,
+          "sha256": "8303fdde77fad215c427d48d19ec6553559a4cfd7993f6661d55d2bf845f8a06"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0.tvx",
+          "size_bytes": 614,
+          "sha256": "64a1fbff3032af9bda7aec59ddbd8dacd907414215a297d99c13c2775a561cb9"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene104_0.doc",
+          "size_bytes": 321953,
+          "sha256": "9e14f3b2847eb172d98bf9616b65baf6a2e8157fb0cc63614d5743d5d89a2750"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene104_0.pos",
+          "size_bytes": 2701984,
+          "sha256": "14b7adbe3fb2b03f1b310d0438c75edf0c2f76cc49f6b44c60f32d06fa62721c"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene104_0.psm",
+          "size_bytes": 112,
+          "sha256": "8bc468ac8eb425ad56a469137d7fc1f6cb7f8e7da0d0d891d560ce43d096742c"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene104_0.tim",
+          "size_bytes": 619483,
+          "sha256": "51a408ea7dd20737688aaf34d70c644e67129a5173c723d15b5aa1043a9a9828"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene104_0.tip",
+          "size_bytes": 10690,
+          "sha256": "e8069a7a6b434fcc5f5d74ea9ded4778eb31232757515ab2b381b2d195553137"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene104_0.tmd",
+          "size_bytes": 246,
+          "sha256": "810809aaa7d4353cf77fdec4ea1e8e032ce9f014d84b654cf4480465bb4e2e90"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene90_0.dvd",
+          "size_bytes": 21486,
+          "sha256": "dfa8008447de92ddbf9d7826333c39fef7dd759074b75ad8b25a829327181f55"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/_0_Lucene90_0.dvm",
+          "size_bytes": 171,
+          "sha256": "881fb10a227a894bc1837c31a32ef260936881394fa1ddc5e100c3eb9423aece"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/segments_1",
+          "size_bytes": 155,
+          "sha256": "9c0649b36b08dfb46cb5ee9fb5bd22eea95b4b3978d0d0ca8130051998be9570"
+        },
+        {
+          "path": "artifacts/bm25_pilot/index__sympy__sympy-13852/index/write.lock",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "artifacts/bm25_pilot/matplotlib__matplotlib-26466/documents.jsonl",
+          "size_bytes": 7108360,
+          "sha256": "a163b03a98f5359e34c0ad88e7f68e6914d9e14b1dfbc23bf6c1000765ac4ae0"
+        },
+        {
+          "path": "artifacts/bm25_pilot/pytest-dev__pytest-10051/documents.jsonl",
+          "size_bytes": 1109032,
+          "sha256": "9cd0eb75c7f6dad837dec6cb77f859d2de3b39480613bcd7222f3db48021fdb0"
+        },
+        {
+          "path": "artifacts/bm25_pilot/sphinx-doc__sphinx-9658/documents.jsonl",
+          "size_bytes": 2669593,
+          "sha256": "db34e06d6056ee3a2184ee403bfe89c27cb413633ee4528c1ec8c9df0aaefb1b"
+        },
+        {
+          "path": "artifacts/bm25_pilot/sympy__sympy-13852/documents.jsonl",
+          "size_bytes": 18044860,
+          "sha256": "9dccec3562ceba77211169b029277894e1e25f23f8a4f029e23e2459d37b1257"
+        }
+      ]
+    },
+    {
+      "relative_path": "artifacts/coderankembed_pilot",
+      "exists": true,
+      "status": "present",
+      "kind": "directory",
+      "file_count": 10,
+      "size_bytes": 1411421,
+      "directory_manifest_sha256": "a02e971e5f29b24f4baadc10fb8ab11a7d614f67bc5cebc641ac3604f64b2df5",
+      "files": [
+        {
+          "path": "artifacts/coderankembed_pilot/django__django-15863/candidate_manifest.jsonl",
+          "size_bytes": 463090,
+          "sha256": "e8859105ae2b0fd462a3faf16b397e5d04b0494d5922604f9637d00d62f2be8d"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/django__django-15863/candidate_manifest.meta.json",
+          "size_bytes": 2564,
+          "sha256": "e7c4f9a2ce2e47eea16440ed7e2c09a58cefc2055f074ca2de0d9e80a613b471"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/matplotlib__matplotlib-26466/candidate_manifest.jsonl",
+          "size_bytes": 432636,
+          "sha256": "984b859c0e287a2cdb668dd8edec233cc6d9b9a574a0cb6e1242fe330997e098"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/matplotlib__matplotlib-26466/candidate_manifest.meta.json",
+          "size_bytes": 2603,
+          "sha256": "8c9f9be0295e8e937c46a0d0722dbc34c6981dde1079330fbfce0203d4b3a7b4"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/pytest-dev__pytest-10051/candidate_manifest.jsonl",
+          "size_bytes": 46282,
+          "sha256": "763a0d852f22a4ba53c7f8ec921e8788ce2535d4b3f6757845199129629d2051"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/pytest-dev__pytest-10051/candidate_manifest.meta.json",
+          "size_bytes": 2574,
+          "sha256": "bf62b1339a0530e43c5b1707d6a374e45f0d3655ac78902c6afdc28ce5eb7a86"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/sphinx-doc__sphinx-9658/candidate_manifest.jsonl",
+          "size_bytes": 96004,
+          "sha256": "74e66ff2eea1b48692d045fe7338f244a269de74226776b701130b414a39f1bf"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/sphinx-doc__sphinx-9658/candidate_manifest.meta.json",
+          "size_bytes": 2578,
+          "sha256": "934db0759f5104c1e54b48ac75a84ad0996ea651ba5667f90f50e0d02651e0e5"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/sympy__sympy-13852/candidate_manifest.jsonl",
+          "size_bytes": 360528,
+          "sha256": "f60429019edc02835a0936550f8c5650c52daeaeaf33f523e0a038af74ebc7be"
+        },
+        {
+          "path": "artifacts/coderankembed_pilot/sympy__sympy-13852/candidate_manifest.meta.json",
+          "size_bytes": 2562,
+          "sha256": "761c77df36ff199bb05a34ee3c3757e404f0f1fd2b5ba6dd55c9c84541dc2d19"
+        }
+      ]
+    },
+    {
+      "relative_path": "runs/bm25_pilot_freeze/retrieval",
+      "exists": true,
+      "status": "present",
+      "kind": "directory",
+      "file_count": 5,
+      "size_bytes": 23557,
+      "directory_manifest_sha256": "2477b86c2ac46fe3e861e5fcdcb3f9f6b06df49fd73daa386ccb3db4ed5097ba",
+      "files": [
+        {
+          "path": "runs/bm25_pilot_freeze/retrieval/django__django-15863.jsonl",
+          "size_bytes": 3881,
+          "sha256": "b36d986cf4c844b103b3de952a3514b135733ef735e904d3015c1a692ff012b5"
+        },
+        {
+          "path": "runs/bm25_pilot_freeze/retrieval/matplotlib__matplotlib-26466.jsonl",
+          "size_bytes": 4607,
+          "sha256": "c1ab85910808e5e0a8bbb73055fa9863453621a8a72366451466277d460d7932"
+        },
+        {
+          "path": "runs/bm25_pilot_freeze/retrieval/pytest-dev__pytest-10051.jsonl",
+          "size_bytes": 4343,
+          "sha256": "956d9e30b6447a325833e1ed4e0ae2f4cebe00989939f1401f674b4e9b98db92"
+        },
+        {
+          "path": "runs/bm25_pilot_freeze/retrieval/sphinx-doc__sphinx-9658.jsonl",
+          "size_bytes": 5787,
+          "sha256": "38a996bd40a059d5e112439f0f8b31214f58002b1f4f33732d09b1cfcf11d560"
+        },
+        {
+          "path": "runs/bm25_pilot_freeze/retrieval/sympy__sympy-13852.jsonl",
+          "size_bytes": 4939,
+          "sha256": "60ce99a024d75f17d3bac3ac7838ebb41f7e66cd063e7b79f14c47c6f352f8af"
+        }
+      ]
+    },
+    {
+      "relative_path": "data/external/swebench_verified_hf_snapshot",
+      "exists": true,
+      "status": "present",
+      "kind": "directory",
+      "file_count": 0,
+      "size_bytes": 0,
+      "directory_manifest_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": []
+    },
+    {
+      "relative_path": "models/hrm-code",
+      "exists": false,
+      "status": "missing"
+    }
+  ]
+}

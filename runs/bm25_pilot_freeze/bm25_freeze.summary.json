@@ -1,0 +1,20 @@
+{
+  "schema_version": "bm25_freeze_summary.v1",
+  "created_at": "2026-07-22T15:37:54.533375+00:00",
+  "artifact_status": "frozen",
+  "experiment_role": "formal_default_retriever",
+  "config_path": "configs/retrieval/swebench_bm25_file_level.v1.json",
+  "config_sha256": "065e4b57a7d11e4b21bf999a15b54033d7f99caf19592b2172a840fce622dbe1",
+  "safe_manifest_path": "data/swebench_verified_retrieval_pilot/pilot_instances.safe.jsonl",
+  "safe_manifest_sha256": "3727ad0f937b58d72b0726350b652cafe216f2635f9fc02be4e47c501452fefd",
+  "swebench_snapshot_path": "runs/environment_snapshot/swebench_version.txt",
+  "swebench_snapshot_sha256": "26e486108f1d06bf75df3cbfc014496c38f5f14b056e27e58920d600403a648f",
+  "swebench_commit": null,
+  "instance_count": 5,
+  "success_count": 5,
+  "failed_count": 0,
+  "all_success": true,
+  "result_manifest": "runs/bm25_pilot_freeze/bm25_artifacts.jsonl",
+  "result_manifest_sha256": "026cb9f4d137ccb94f312be890bafa23c37e070432ee8f9e41d84da5645e5334",
+  "next_stage": "freeze_shared_context"
+}

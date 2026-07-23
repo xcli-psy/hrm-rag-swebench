@@ -1,0 +1,15 @@
+{
+  "schema_version": "snapshot_registry_summary.v2",
+  "created_at": "2026-07-22T16:08:22.314827+00:00",
+  "snapshot_kind": "shallow_bare_git_repository",
+  "instance_manifest": "/root/autodl-tmp/hrm-rag-work/data/swebench_verified_retrieval_pilot/pilot_instances.safe.jsonl",
+  "instance_manifest_sha256": "3727ad0f937b58d72b0726350b652cafe216f2635f9fc02be4e47c501452fefd",
+  "instance_count": 5,
+  "success_count": 5,
+  "failed_count": 0,
+  "failed_instances": [],
+  "all_success": true,
+  "registry_path": "/root/autodl-tmp/hrm-rag-work/runs/snapshot_registry/snapshot_registry.jsonl",
+  "registry_sha256": "a4461242275fcb3889c5d98cb7f6c8309ccb4b84ba995f93c5929563281811ec",
+  "next_stage": "batch_gold_canary"
+}

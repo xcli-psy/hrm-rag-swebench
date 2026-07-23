@@ -1,0 +1,15 @@
+{
+  "schema": "evaluator_adapter_checkpoint.v1",
+  "task": "SWE-bench snapshot-compatible evaluator adapter",
+  "status": "success",
+  "invalid_patch_path": {
+    "outcome": "patch_parse_failed",
+    "remote_evaluation_attempted": false
+  },
+  "valid_patch_path": {
+    "outcome": "resolved",
+    "completed": true,
+    "resolved": true,
+    "swebench_commit": "f7bbbb2ccdf479001d6467c9e34af59e44a840f9"
+  }
+}

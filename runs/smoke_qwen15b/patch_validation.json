@@ -1,0 +1,42 @@
+{
+  "schema_version": "patch_validation.v1",
+  "instance_id": "sympy__sympy-20590",
+  "status": "invalid_patch",
+  "repo": "sympy/sympy",
+  "expected_base_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+  "validated_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+  "source_patch_parse_schema": "patch_parse.v1",
+  "source_model_patch_sha256": "6efe1703bf80926ada01f25ab145125ab7a2354dae7bd4df3e25b096b413403a",
+  "validator_name": "git_apply_worktree_validator",
+  "validator_version": "1.0",
+  "check_passed": false,
+  "check_returncode": 128,
+  "check_stdout": "",
+  "check_stderr": "error: patch fragment without header at line 17: @@ -18,7 +18,7 @@ def threaded_factory(func, use_add):\n",
+  "apply_attempted": false,
+  "apply_passed": false,
+  "apply_returncode": null,
+  "apply_stdout": "",
+  "apply_stderr": "",
+  "changed_files": [],
+  "git_status_after_apply": [],
+  "diff_stat": "",
+  "warnings": [
+    "git_apply_check_failed"
+  ],
+  "metadata": {
+    "validation_isolation": "temporary_detached_git_worktree",
+    "source_patch_file": "/root/autodl-tmp/hrm-rag-work/runs/smoke_qwen15b/model_patch.diff",
+    "worktree_root": "/root/autodl-tmp/hrm-rag-work/runs/_validation_worktrees",
+    "temporary_worktree_removed": true,
+    "cleanup_stderr": "",
+    "main_repository_head": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+    "main_repository_clean": true,
+    "run_stage": "pipeline_smoke_test",
+    "artifact_status": "non_final",
+    "model_role": "pipeline_sample_model",
+    "eligible_for_final_experiment": false,
+    "formal_cot_baseline_selected": false
+  },
+  "error": null
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "retriever_config.v1",
+  "artifact_status": "frozen_configuration",
+  "experiment_role": "formal_default_retriever",
+  "retriever_name": "swebench_bm25",
+  "retriever_type": "lexical",
+  "implementation": "SWE-bench Pyserini/Lucene",
+  "query_field": "problem_statement",
+  "document_encoding": "file_name_and_contents",
+  "document_text_definition": "relative_path + '\\n' + file_contents",
+  "include_tests": false,
+  "top_k": 20,
+  "dependency_expansion": false,
+  "gold_file_injection": false,
+  "instance_specific_tuning": false,
+  "retriever_selection_policy": "BM25 frozen without further retriever tuning",
+  "retriever_comparison_status": "deferred_non_blocking",
+  "fairness_contract": {
+    "same_retrieval_artifact_for_all_models": true,
+    "same_retrieval_ranking_for_all_models": true,
+    "same_final_context_text_for_all_models": true,
+    "same_total_sequence_budget": 4096
+  }
+}

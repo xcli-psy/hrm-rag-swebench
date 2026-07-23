@@ -1,0 +1,527 @@
+{
+  "correlations": {
+    "interpretation": "Negative log_tokens_vs_score or positive log_tokens_vs_rank indicates shorter files tend to rank higher.",
+    "pearson_log_tokens_vs_rank": 0.7631398218656078,
+    "pearson_log_tokens_vs_score": -0.7587713054145583
+  },
+  "gold": {
+    "document_index": 106,
+    "path": "sympy/core/_print_helpers.py",
+    "rank": 101,
+    "score": 0.29296135902404785,
+    "tokens": 585
+  },
+  "instance_id": "sympy__sympy-20590",
+  "length_bins": [
+    {
+      "bin": "0-512",
+      "count": 165,
+      "mean_rank": 191.3212121212121,
+      "mean_score": 0.2581263780593872,
+      "median_rank": 166.0,
+      "median_score": 0.25969865918159485,
+      "top100_count": 53,
+      "top20_count": 13
+    },
+    {
+      "bin": "513-1024",
+      "count": 109,
+      "mean_rank": 214.32110091743118,
+      "mean_score": 0.2441501021385193,
+      "median_rank": 205.0,
+      "median_score": 0.24683251976966858,
+      "top100_count": 27,
+      "top20_count": 4
+    },
+    {
+      "bin": "1025-2048",
+      "count": 127,
+      "mean_rank": 241.4488188976378,
+      "mean_score": 0.23048539459705353,
+      "median_rank": 245.0,
+      "median_score": 0.2318008542060852,
+      "top100_count": 20,
+      "top20_count": 3
+    },
+    {
+      "bin": "2049-4096",
+      "count": 129,
+      "mean_rank": 482.71317829457365,
+      "mean_score": 0.1189446896314621,
+      "median_rank": 462.0,
+      "median_score": 0.10796599090099335,
+      "top100_count": 0,
+      "top20_count": 0
+    },
+    {
+      "bin": "4097-8192",
+      "count": 135,
+      "mean_rank": 631.8296296296296,
+      "mean_score": 0.07606813311576843,
+      "median_rank": 623.0,
+      "median_score": 0.0778680294752121,
+      "top100_count": 0,
+      "top20_count": 0
+    },
+    {
+      "bin": "8193-16384",
+      "count": 75,
+      "mean_rank": 675.9466666666667,
+      "mean_score": 0.06699508428573608,
+      "median_rank": 700.0,
+      "median_score": 0.06648605316877365,
+      "top100_count": 0,
+      "top20_count": 0
+    },
+    {
+      "bin": "16385-32768",
+      "count": 48,
+      "mean_rank": 651.9166666666666,
+      "mean_score": 0.07061754167079926,
+      "median_rank": 651.5,
+      "median_score": 0.07417073845863342,
+      "top100_count": 0,
+      "top20_count": 0
+    },
+    {
+      "bin": ">=32769",
+      "count": 35,
+      "mean_rank": 683.6571428571428,
+      "mean_score": 0.0628606453537941,
+      "median_rank": 699.0,
+      "median_score": 0.06658082455396652,
+      "top100_count": 0,
+      "top20_count": 0
+    }
+  ],
+  "length_statistics": {
+    "all_candidates": {
+      "count": 823,
+      "maximum": 454926,
+      "mean": 8578.034021871203,
+      "median": 2174.0,
+      "minimum": 18
+    },
+    "bottom100": {
+      "count": 100,
+      "maximum": 277078,
+      "mean": 21585.66,
+      "median": 10242.5,
+      "minimum": 29
+    },
+    "top100": {
+      "count": 100,
+      "maximum": 2006,
+      "mean": 576.04,
+      "median": 447.5,
+      "minimum": 18
+    },
+    "top20": {
+      "count": 20,
+      "maximum": 1649,
+      "mean": 411.7,
+      "median": 221.5,
+      "minimum": 18
+    }
+  },
+  "ranks_90_to_110": [
+    {
+      "document_index": 142,
+      "exceeds_8192": false,
+      "path": "sympy/discrete/__init__.py",
+      "rank": 90,
+      "score": 0.29742231965065,
+      "tokens": 306
+    },
+    {
+      "document_index": 222,
+      "exceeds_8192": false,
+      "path": "sympy/multipledispatch/__init__.py",
+      "rank": 91,
+      "score": 0.29658979177474976,
+      "tokens": 104
+    },
+    {
+      "document_index": 724,
+      "exceeds_8192": false,
+      "path": "sympy/polys/domains/field.py",
+      "rank": 92,
+      "score": 0.29653728008270264,
+      "tokens": 864
+    },
+    {
+      "document_index": 570,
+      "exceeds_8192": false,
+      "path": "sympy/matrices/expressions/transpose.py",
+      "rank": 93,
+      "score": 0.296035498380661,
+      "tokens": 875
+    },
+    {
+      "document_index": 362,
+      "exceeds_8192": false,
+      "path": "sympy/sets/powerset.py",
+      "rank": 94,
+      "score": 0.2951437830924988,
+      "tokens": 916
+    },
+    {
+      "document_index": 381,
+      "exceeds_8192": false,
+      "path": "sympy/solvers/__init__.py",
+      "rank": 95,
+      "score": 0.2943285405635834,
+      "tokens": 763
+    },
+    {
+      "document_index": 359,
+      "exceeds_8192": false,
+      "path": "sympy/sets/contains.py",
+      "rank": 96,
+      "score": 0.2939063310623169,
+      "tokens": 431
+    },
+    {
+      "document_index": 543,
+      "exceeds_8192": false,
+      "path": "sympy/logic/utilities/__init__.py",
+      "rank": 97,
+      "score": 0.29372715950012207,
+      "tokens": 41
+    },
+    {
+      "document_index": 452,
+      "exceeds_8192": false,
+      "path": "sympy/vector/deloperator.py",
+      "rank": 98,
+      "score": 0.29363948106765747,
+      "tokens": 1058
+    },
+    {
+      "document_index": 444,
+      "exceeds_8192": false,
+      "path": "sympy/utilities/randtest.py",
+      "rank": 99,
+      "score": 0.29342228174209595,
+      "tokens": 109
+    },
+    {
+      "document_index": 557,
+      "exceeds_8192": false,
+      "path": "sympy/matrices/expressions/funcmatrix.py",
+      "rank": 100,
+      "score": 0.2930944561958313,
+      "tokens": 1116
+    },
+    {
+      "document_index": 106,
+      "exceeds_8192": false,
+      "path": "sympy/core/_print_helpers.py",
+      "rank": 101,
+      "score": 0.29296135902404785,
+      "tokens": 585
+    },
+    {
+      "document_index": 65,
+      "exceeds_8192": false,
+      "path": "sympy/codegen/cnodes.py",
+      "rank": 102,
+      "score": 0.29294082522392273,
+      "tokens": 791
+    },
+    {
+      "document_index": 427,
+      "exceeds_8192": false,
+      "path": "sympy/unify/usympy.py",
+      "rank": 103,
+      "score": 0.29286807775497437,
+      "tokens": 1325
+    },
+    {
+      "document_index": 636,
+      "exceeds_8192": false,
+      "path": "sympy/physics/quantum/dagger.py",
+      "rank": 104,
+      "score": 0.2928028702735901,
+      "tokens": 785
+    },
+    {
+      "document_index": 430,
+      "exceeds_8192": false,
+      "path": "sympy/utilities/benchmarking.py",
+      "rank": 105,
+      "score": 0.2924361824989319,
+      "tokens": 113
+    },
+    {
+      "document_index": 411,
+      "exceeds_8192": false,
+      "path": "sympy/strategies/__init__.py",
+      "rank": 106,
+      "score": 0.29225414991378784,
+      "tokens": 368
+    },
+    {
+      "document_index": 477,
+      "exceeds_8192": false,
+      "path": "sympy/core/benchmarks/bench_sympify.py",
+      "rank": 107,
+      "score": 0.2918906807899475,
+      "tokens": 75
+    },
+    {
+      "document_index": 252,
+      "exceeds_8192": false,
+      "path": "sympy/physics/paulialgebra.py",
+      "rank": 108,
+      "score": 0.2918853163719177,
+      "tokens": 1855
+    },
+    {
+      "document_index": 644,
+      "exceeds_8192": false,
+      "path": "sympy/physics/quantum/matrixcache.py",
+      "rank": 109,
+      "score": 0.29061517119407654,
+      "tokens": 1247
+    },
+    {
+      "document_index": 755,
+      "exceeds_8192": false,
+      "path": "sympy/sets/handlers/add.py",
+      "rank": 110,
+      "score": 0.2902672290802002,
+      "tokens": 749
+    }
+  ],
+  "schema_version": "coderankembed_failure_analysis.v1",
+  "selected_paths": [
+    {
+      "document_index": 106,
+      "exceeds_8192": false,
+      "path": "sympy/core/_print_helpers.py",
+      "present": true,
+      "rank": 101,
+      "score": 0.29296135902404785,
+      "tokens": 585
+    },
+    {
+      "document_index": 111,
+      "exceeds_8192": true,
+      "path": "sympy/core/basic.py",
+      "present": true,
+      "rank": 474,
+      "score": 0.10530164837837219,
+      "tokens": 17968
+    },
+    {
+      "document_index": 122,
+      "exceeds_8192": true,
+      "path": "sympy/core/function.py",
+      "present": true,
+      "rank": 535,
+      "score": 0.09339423477649689,
+      "tokens": 32949
+    },
+    {
+      "document_index": 134,
+      "exceeds_8192": false,
+      "path": "sympy/core/symbol.py",
+      "present": true,
+      "rank": 461,
+      "score": 0.10882490128278732,
+      "tokens": 7834
+    },
+    {
+      "document_index": 112,
+      "exceeds_8192": false,
+      "path": "sympy/core/cache.py",
+      "present": true,
+      "rank": 14,
+      "score": 0.3655332326889038,
+      "tokens": 1274
+    },
+    {
+      "document_index": 28,
+      "exceeds_8192": false,
+      "path": "sympy/release.py",
+      "present": true,
+      "rank": 1,
+      "score": 0.442310631275177,
+      "tokens": 23
+    },
+    {
+      "document_index": 25,
+      "exceeds_8192": false,
+      "path": "sympy/abc.py",
+      "present": true,
+      "rank": 2,
+      "score": 0.40756651759147644,
+      "tokens": 1336
+    }
+  ],
+  "status": "success",
+  "top20": [
+    {
+      "document_index": 28,
+      "exceeds_8192": false,
+      "path": "sympy/release.py",
+      "rank": 1,
+      "score": 0.442310631275177,
+      "tokens": 23
+    },
+    {
+      "document_index": 25,
+      "exceeds_8192": false,
+      "path": "sympy/abc.py",
+      "rank": 2,
+      "score": 0.40756651759147644,
+      "tokens": 1336
+    },
+    {
+      "document_index": 37,
+      "exceeds_8192": false,
+      "path": "sympy/algebras/__init__.py",
+      "rank": 3,
+      "score": 0.3928433954715729,
+      "tokens": 44
+    },
+    {
+      "document_index": 428,
+      "exceeds_8192": false,
+      "path": "sympy/utilities/__init__.py",
+      "rank": 4,
+      "score": 0.38572895526885986,
+      "tokens": 348
+    },
+    {
+      "document_index": 202,
+      "exceeds_8192": false,
+      "path": "sympy/matrices/__init__.py",
+      "rank": 5,
+      "score": 0.3848152458667755,
+      "tokens": 825
+    },
+    {
+      "document_index": 754,
+      "exceeds_8192": false,
+      "path": "sympy/sets/handlers/__init__.py",
+      "rank": 6,
+      "score": 0.3833376169204712,
+      "tokens": 20
+    },
+    {
+      "document_index": 463,
+      "exceeds_8192": false,
+      "path": "sympy/deprecated/__init__.py",
+      "rank": 7,
+      "score": 0.38024240732192993,
+      "tokens": 123
+    },
+    {
+      "document_index": 258,
+      "exceeds_8192": false,
+      "path": "sympy/plotting/__init__.py",
+      "rank": 8,
+      "score": 0.37967514991760254,
+      "tokens": 173
+    },
+    {
+      "document_index": 475,
+      "exceeds_8192": false,
+      "path": "sympy/core/benchmarks/bench_basic.py",
+      "rank": 9,
+      "score": 0.3765155076980591,
+      "tokens": 99
+    },
+    {
+      "document_index": 418,
+      "exceeds_8192": false,
+      "path": "sympy/tensor/__init__.py",
+      "rank": 10,
+      "score": 0.37349244952201843,
+      "tokens": 270
+    },
+    {
+      "document_index": 357,
+      "exceeds_8192": false,
+      "path": "sympy/sets/__init__.py",
+      "rank": 11,
+      "score": 0.3720415234565735,
+      "tokens": 324
+    },
+    {
+      "document_index": 515,
+      "exceeds_8192": false,
+      "path": "sympy/integrals/rubi/symbol.py",
+      "rank": 12,
+      "score": 0.37173163890838623,
+      "tokens": 514
+    },
+    {
+      "document_index": 464,
+      "exceeds_8192": false,
+      "path": "sympy/deprecated/class_registry.py",
+      "rank": 13,
+      "score": 0.366973340511322,
+      "tokens": 561
+    },
+    {
+      "document_index": 112,
+      "exceeds_8192": false,
+      "path": "sympy/core/cache.py",
+      "rank": 14,
+      "score": 0.3655332326889038,
+      "tokens": 1274
+    },
+    {
+      "document_index": 340,
+      "exceeds_8192": false,
+      "path": "sympy/sandbox/__init__.py",
+      "rank": 15,
+      "score": 0.36457303166389465,
+      "tokens": 65
+    },
+    {
+      "document_index": 47,
+      "exceeds_8192": false,
+      "path": "sympy/benchmarks/__init__.py",
+      "rank": 16,
+      "score": 0.3642033338546753,
+      "tokens": 18
+    },
+    {
+      "document_index": 627,
+      "exceeds_8192": false,
+      "path": "sympy/physics/quantum/__init__.py",
+      "rank": 17,
+      "score": 0.36353838443756104,
+      "tokens": 528
+    },
+    {
+      "document_index": 609,
+      "exceeds_8192": false,
+      "path": "sympy/physics/hep/__init__.py",
+      "rank": 18,
+      "score": 0.3578763008117676,
+      "tokens": 20
+    },
+    {
+      "document_index": 472,
+      "exceeds_8192": false,
+      "path": "sympy/core/benchmarks/__init__.py",
+      "rank": 19,
+      "score": 0.35731634497642517,
+      "tokens": 20
+    },
+    {
+      "document_index": 699,
+      "exceeds_8192": false,
+      "path": "sympy/plotting/pygletplot/plot_interval.py",
+      "rank": 20,
+      "score": 0.3563845157623291,
+      "tokens": 1649
+    }
+  ],
+  "warning": "This is post-hoc failure analysis on an exposed engineering smoke instance. It must not be used to tune formal evaluation settings."
+}

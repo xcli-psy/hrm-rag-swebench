@@ -1,0 +1,46 @@
+{
+  "schema_version": "patch_validation.v1",
+  "instance_id": "sympy__sympy-20590",
+  "status": "applicable",
+  "repo": "sympy/sympy",
+  "expected_base_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+  "validated_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+  "source_patch_parse_schema": "patch_parse.v1",
+  "source_model_patch_sha256": "07da2ab5b677e80d9b7ce6605db89c1866ae77fc268eddf1305e2aec6090293d",
+  "validator_name": "git_apply_worktree_validator",
+  "validator_version": "1.0",
+  "check_passed": true,
+  "check_returncode": 0,
+  "check_stdout": "",
+  "check_stderr": "",
+  "apply_attempted": true,
+  "apply_passed": true,
+  "apply_returncode": 0,
+  "apply_stdout": "",
+  "apply_stderr": "",
+  "changed_files": [
+    "sympy/utilities/decorator.py"
+  ],
+  "git_status_after_apply": [
+    " M sympy/utilities/decorator.py"
+  ],
+  "diff_stat": " sympy/utilities/decorator.py | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\n",
+  "warnings": [],
+  "metadata": {
+    "validation_isolation": "temporary_detached_git_worktree",
+    "source_patch_file": "/root/autodl-tmp/hrm-rag-work/runs/validator_success_smoke/model_patch.diff",
+    "worktree_root": "/root/autodl-tmp/hrm-rag-work/runs/_validation_worktrees",
+    "temporary_worktree_removed": true,
+    "cleanup_stderr": "",
+    "main_repository_head": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+    "main_repository_clean": true,
+    "run_stage": "validator_success_smoke_test",
+    "artifact_status": "synthetic_fixture",
+    "model_role": "pipeline_sample_model",
+    "eligible_for_final_experiment": false,
+    "formal_cot_baseline_selected": false,
+    "synthetic_patch": true,
+    "not_a_model_prediction": true
+  },
+  "error": null
+}

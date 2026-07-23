@@ -1,0 +1,193 @@
+{
+  "schema_version": "context.v1",
+  "instance_id": "sympy__sympy-20590",
+  "repo": "sympy/sympy",
+  "base_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+  "source_retrieval_schema": "retrieval.v1",
+  "retriever_name": "swebench_bm25",
+  "prompt_style": "swebench_style3_compatible_whole_file",
+  "tokenizer_name": "cl100k_base",
+  "model_max_length": 4096,
+  "max_input_tokens": 3072,
+  "max_new_tokens": 1024,
+  "base_prompt_tokens": 293,
+  "prompt_token_count": 2294,
+  "prompt_sha256": "dfffbd5714e5aad83800d8715e0f5274d82d918a055d3d54e63a56edeb01dfcb",
+  "selected_files": [
+    {
+      "retrieval_rank": 7,
+      "path": "sympy/utilities/decorator.py",
+      "retrieval_score": 45.661399841308594,
+      "standalone_token_count": 2001,
+      "content_sha256": "03a6a5a9fa97608930a34a65c41f5b14f56923d2e55416cf271177a44297cd75"
+    }
+  ],
+  "skipped_files": [
+    {
+      "rank": 1,
+      "path": "sympy/utilities/lambdify.py",
+      "score": 69.29949951171875,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 13822,
+      "candidate_prompt_tokens": 14115
+    },
+    {
+      "rank": 2,
+      "path": "sympy/core/function.py",
+      "score": 67.23889923095703,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 34344,
+      "candidate_prompt_tokens": 34637
+    },
+    {
+      "rank": 3,
+      "path": "sympy/core/basic.py",
+      "score": 56.559898376464844,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 19315,
+      "candidate_prompt_tokens": 19608
+    },
+    {
+      "rank": 4,
+      "path": "sympy/integrals/risch.py",
+      "score": 53.925899505615234,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 20678,
+      "candidate_prompt_tokens": 20971
+    },
+    {
+      "rank": 5,
+      "path": "sympy/codegen/ast.py",
+      "score": 49.13119888305664,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 16422,
+      "candidate_prompt_tokens": 16715
+    },
+    {
+      "rank": 6,
+      "path": "sympy/core/numbers.py",
+      "score": 47.118499755859375,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 37398,
+      "candidate_prompt_tokens": 37691
+    },
+    {
+      "rank": 8,
+      "path": "sympy/core/compatibility.py",
+      "score": 45.392601013183594,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 6961,
+      "candidate_prompt_tokens": 9255
+    },
+    {
+      "rank": 9,
+      "path": "sympy/solvers/solveset.py",
+      "score": 45.14680099487305,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 38481,
+      "candidate_prompt_tokens": 40775
+    },
+    {
+      "rank": 10,
+      "path": "sympy/core/relational.py",
+      "score": 43.767398834228516,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 13235,
+      "candidate_prompt_tokens": 15529
+    },
+    {
+      "rank": 11,
+      "path": "sympy/core/sympify.py",
+      "score": 43.25559997558594,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 5745,
+      "candidate_prompt_tokens": 8039
+    },
+    {
+      "rank": 12,
+      "path": "sympy/integrals/integrals.py",
+      "score": 42.77859878540039,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 16990,
+      "candidate_prompt_tokens": 19284
+    },
+    {
+      "rank": 13,
+      "path": "sympy/core/assumptions.py",
+      "score": 42.21770095825195,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 5024,
+      "candidate_prompt_tokens": 7318
+    },
+    {
+      "rank": 14,
+      "path": "sympy/utilities/codegen.py",
+      "score": 41.22529983520508,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 21337,
+      "candidate_prompt_tokens": 23631
+    },
+    {
+      "rank": 15,
+      "path": "sympy/core/singleton.py",
+      "score": 40.39350128173828,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 2017,
+      "candidate_prompt_tokens": 4311
+    },
+    {
+      "rank": 16,
+      "path": "sympy/stats/rv.py",
+      "score": 40.38850021362305,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 14515,
+      "candidate_prompt_tokens": 16809
+    },
+    {
+      "rank": 17,
+      "path": "sympy/logic/boolalg.py",
+      "score": 39.31340026855469,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 30598,
+      "candidate_prompt_tokens": 32892
+    },
+    {
+      "rank": 18,
+      "path": "sympy/solvers/solvers.py",
+      "score": 38.937599182128906,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 38311,
+      "candidate_prompt_tokens": 40605
+    },
+    {
+      "rank": 19,
+      "path": "sympy/core/expr.py",
+      "score": 38.43199920654297,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 41393,
+      "candidate_prompt_tokens": 43687
+    },
+    {
+      "rank": 20,
+      "path": "sympy/utilities/autowrap.py",
+      "score": 38.075599670410156,
+      "reason": "would_exceed_input_budget",
+      "standalone_token_count": 10841,
+      "candidate_prompt_tokens": 13135
+    }
+  ],
+  "metadata": {
+    "packing_strategy": "greedy_whole_file_by_retrieval_rank",
+    "line_numbers": true,
+    "file_markers": true,
+    "include_readme": false,
+    "retrieval_hit_count": 20,
+    "run_stage": "pipeline_smoke_test",
+    "artifact_status": "non_final",
+    "final_experiment": false,
+    "tokenizer_role": "temporary_budget_estimator",
+    "requires_rebuild_with_model_tokenizer": true,
+    "newline_normalization": "LF",
+    "notes": "cl100k_base is used only to validate the RAG pipeline and context-budget logic."
+  }
+}

@@ -1,0 +1,8 @@
+snapshot_time: 2026-07-20T21:10:16+08:00
+
+===== Modal import =====
+modal import: OK
+modal version: 1.5.2
+
+===== Modal CLI =====
+modal client version: 1.5.2

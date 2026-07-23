@@ -1,0 +1,29 @@
+{
+  "schema_version": "shared_context_policy.v1",
+  "artifact_status": "frozen_policy",
+  "source_retriever": "swebench_bm25",
+  "source_retrieval_schema": "retrieval.v1",
+  "retrieval_top_k": 20,
+  "selection_policy": "whole_file_greedy",
+  "selection_order": "retrieval_rank_ascending",
+  "oversized_file_policy": "skip",
+  "include_retrieval_scores_in_context": false,
+  "file_delimiter_template": "===== FILE: {path} =====\\n{contents}\\n===== END FILE: {path} =====\\n",
+  "model_max_length": 4096,
+  "max_input_tokens": 3072,
+  "max_new_tokens": 1024,
+  "fairness_contract": {
+    "same_retrieval_artifact": true,
+    "same_selected_paths": true,
+    "same_file_order": true,
+    "same_context_text": true,
+    "same_context_sha256": true,
+    "all_models_must_fit_input_budget": true,
+    "independent_model_specific_packing_forbidden": true
+  },
+  "finalization_gate": {
+    "formal_cot_tokenizer_required": true,
+    "hrm_code_tokenizer_required": true,
+    "joint_tokenizer_budget_check_required": true
+  }
+}

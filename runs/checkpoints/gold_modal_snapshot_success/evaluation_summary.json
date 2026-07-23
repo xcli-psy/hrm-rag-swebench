@@ -1,0 +1,22 @@
+{
+  "schema": "evaluation_run.v1",
+  "run_id": "gold-modal-snapshot-evaluator",
+  "backend": "modal_function_snapshot_compat",
+  "dataset_name": "SWE-bench/SWE-bench_Verified",
+  "split": "test",
+  "instance_id": "sympy__sympy-20590",
+  "model_name_or_path": "gold",
+  "swebench_commit": "f7bbbb2ccdf479001d6467c9e34af59e44a840f9",
+  "repository_setup_modified": true,
+  "prediction_patch_modified": false,
+  "test_patch_modified": false,
+  "eval_script_modified": false,
+  "grading_logic_modified": false,
+  "remote_status": "completed",
+  "remote_stage": "tests_executed",
+  "completed": true,
+  "resolved": true,
+  "total_duration_seconds": 15.672441176138818,
+  "remote_test_duration_seconds": 4.890715197,
+  "run_dir": "/root/autodl-tmp/hrm-rag-work/runs/gold-modal-snapshot-evaluator"
+}

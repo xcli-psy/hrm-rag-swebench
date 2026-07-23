@@ -1,0 +1,139 @@
+# BEGIN HRM-RAG DELIVERY IGNORE
+
+# Python environments and caches
+rag-env/
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Hugging Face, experiment, and model caches
+hf-cache/
+.cache/
+huggingface/
+wandb/
+
+# Local repository copies and third-party source
+repos/
+third_party/
+
+# Large generated artifacts
+artifacts/
+data/external/
+models/
+checkpoints/
+
+# Model, embedding, and archive files
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bundle
+
+# Large or transient run outputs
+runs/**/console.log
+runs/**/builder_console.log
+runs/**/raw_output*
+runs/**/model_patch.diff
+runs/**/.running
+runs/**/.pid
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+.modal*
+.huggingface/
+.netrc
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local delivery archives and temporary files
+delivery/packages/
+delivery/tmp/
+
+# END HRM-RAG DELIVERY IGNORE
+# BEGIN HRM-RAG DELIVERY INVENTORY ADJUSTMENTS
+
+# Local inventory and preflight diagnostics
+delivery/project_inventory.json
+delivery/project_tree.txt
+runs/delivery_preflight/
+
+# Logs, process markers, and editor backups
+*.log
+*.pid
+*.bak_*
+*.before_*
+*.orig
+*~
+
+# Temporary/restored repositories created by validation
+runs/_validation_worktrees/
+runs/**/repo/
+runs/**/restored_repo/
+runs/**/source.git/
+runs/**/pytest_test/
+
+# Historical script copies
+runs/script_backups/
+
+# END HRM-RAG DELIVERY INVENTORY ADJUSTMENTS
+
+# BEGIN HRM-RAG TRACKED RUN SNAPSHOTS
+
+# Archives are migrated separately
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Ignore runs by default
+runs/*
+
+# Curated lightweight and reproducibility records
+!runs/environment_snapshot/
+!runs/checkpoints/
+!runs/evaluator_adapter_gold_generic/
+!runs/evaluator_adapter_qwen15b/
+!runs/evaluator_gold_canary_preflight/
+!runs/evaluator_gold_modal_compat/
+!runs/factory_smoke_bm25/
+!runs/factory_smoke_coderankembed/
+!runs/generic_gold_input/
+!runs/gold-modal-snapshot-evaluator/
+!runs/retrieval_pilot_candidate_build/
+!runs/retrieval_pilot_repository_preparation/
+!runs/shared_context_freeze/
+!runs/smoke_bm25/
+!runs/smoke_coderankembed/
+!runs/smoke_qwen15b/
+!runs/snapshot_modal_integration_inputs/
+!runs/snapshot_registry/
+!runs/validator_success_smoke/
+
+# BM25 freeze: keep only frozen metadata and retrieval JSONL
+!runs/bm25_pilot_freeze/
+runs/bm25_pilot_freeze/*
+!runs/bm25_pilot_freeze/bm25_artifacts.jsonl
+!runs/bm25_pilot_freeze/bm25_freeze.summary.json
+!runs/bm25_pilot_freeze/retrieval/
+
+# END HRM-RAG TRACKED RUN SNAPSHOTS

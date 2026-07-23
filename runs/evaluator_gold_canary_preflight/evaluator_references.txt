@@ -1,0 +1,149 @@
+scripts/run_swebench_modal_compat.py-77-    )
+scripts/run_swebench_modal_compat.py-78-    print("repo:", TARGET_REPO)
+scripts/run_swebench_modal_compat.py-79-    print("base commit:", TARGET_COMMIT)
+scripts/run_swebench_modal_compat.py-80-    print("original hint:", original_hint)
+scripts/run_swebench_modal_compat.py-81-    print("effective hint:", effective_hint)
+scripts/run_swebench_modal_compat.py-82-    print("third-party source modified: False")
+scripts/run_swebench_modal_compat.py-83-    print("record:", record_path.resolve())
+scripts/run_swebench_modal_compat.py-84-
+scripts/run_swebench_modal_compat.py-85-    # Execute the frozen official CLI with the same argv.
+scripts/run_swebench_modal_compat.py-86-    runpy.run_module(
+scripts/run_swebench_modal_compat.py:87:        "swebench.harness.run_evaluation",
+scripts/run_swebench_modal_compat.py-88-        run_name="__main__",
+scripts/run_swebench_modal_compat.py-89-    )
+scripts/run_swebench_modal_compat.py-90-
+scripts/run_swebench_modal_compat.py-91-
+scripts/run_swebench_modal_compat.py-92-if __name__ == "__main__":
+scripts/run_swebench_modal_compat.py-93-    main()
+--
+scripts/run_gold_snapshot_modal_evaluator.py-750-        ],
+scripts/run_gold_snapshot_modal_evaluator.py-751-        text=True,
+scripts/run_gold_snapshot_modal_evaluator.py-752-    ).strip()
+scripts/run_gold_snapshot_modal_evaluator.py-753-
+scripts/run_gold_snapshot_modal_evaluator.py-754-    summary = {
+scripts/run_gold_snapshot_modal_evaluator.py-755-        "schema": "evaluation_run.v1",
+scripts/run_gold_snapshot_modal_evaluator.py-756-        "run_id": RUN_ID,
+scripts/run_gold_snapshot_modal_evaluator.py-757-        "backend": (
+scripts/run_gold_snapshot_modal_evaluator.py-758-            "modal_function_snapshot_compat"
+scripts/run_gold_snapshot_modal_evaluator.py-759-        ),
+scripts/run_gold_snapshot_modal_evaluator.py:760:        "dataset_name": DATASET_NAME,
+scripts/run_gold_snapshot_modal_evaluator.py-761-        "split": SPLIT,
+scripts/run_gold_snapshot_modal_evaluator.py-762-        "instance_id": INSTANCE_ID,
+scripts/run_gold_snapshot_modal_evaluator.py-763-        "model_name_or_path": prediction[
+scripts/run_gold_snapshot_modal_evaluator.py-764-            KEY_MODEL
+scripts/run_gold_snapshot_modal_evaluator.py-765-        ],
+scripts/run_gold_snapshot_modal_evaluator.py-766-        "swebench_commit": swebench_commit,
+scripts/run_gold_snapshot_modal_evaluator.py-767-        "repository_setup_modified": True,
+scripts/run_gold_snapshot_modal_evaluator.py-768-        "prediction_patch_modified": False,
+scripts/run_gold_snapshot_modal_evaluator.py-769-        "test_patch_modified": False,
+scripts/run_gold_snapshot_modal_evaluator.py-770-        "eval_script_modified": False,
+--
+scripts/build_evaluation_adapter_record.py-270-    parse_metadata = (
+scripts/build_evaluation_adapter_record.py-271-        parse_record.get("metadata", {})
+scripts/build_evaluation_adapter_record.py-272-        if parse_record
+scripts/build_evaluation_adapter_record.py-273-        else {}
+scripts/build_evaluation_adapter_record.py-274-    )
+scripts/build_evaluation_adapter_record.py-275-
+scripts/build_evaluation_adapter_record.py-276-    record = {
+scripts/build_evaluation_adapter_record.py-277-        "schema": "evaluation_run.v1",
+scripts/build_evaluation_adapter_record.py-278-        "run_id": args.run_id,
+scripts/build_evaluation_adapter_record.py-279-        "backend": "snapshot_modal_adapter",
+scripts/build_evaluation_adapter_record.py:280:        "dataset_name": args.dataset_name,
+scripts/build_evaluation_adapter_record.py-281-        "split": args.split,
+scripts/build_evaluation_adapter_record.py-282-        "instance_id": instance_id,
+scripts/build_evaluation_adapter_record.py-283-        "model_name_or_path": model_name,
+scripts/build_evaluation_adapter_record.py-284-        "created_at": datetime.now(
+scripts/build_evaluation_adapter_record.py-285-            timezone.utc
+scripts/build_evaluation_adapter_record.py-286-        ).isoformat(),
+scripts/build_evaluation_adapter_record.py-287-        "input": {
+scripts/build_evaluation_adapter_record.py-288-            "prediction_path": str(
+scripts/build_evaluation_adapter_record.py-289-                args.prediction
+scripts/build_evaluation_adapter_record.py-290-            ),
+--
+scripts/run_snapshot_modal_evaluator.py-913-        ],
+scripts/run_snapshot_modal_evaluator.py-914-        text=True,
+scripts/run_snapshot_modal_evaluator.py-915-    ).strip()
+scripts/run_snapshot_modal_evaluator.py-916-
+scripts/run_snapshot_modal_evaluator.py-917-    summary = {
+scripts/run_snapshot_modal_evaluator.py-918-        "schema": "evaluation_run.v1",
+scripts/run_snapshot_modal_evaluator.py-919-        "run_id": run_id,
+scripts/run_snapshot_modal_evaluator.py-920-        "backend": (
+scripts/run_snapshot_modal_evaluator.py-921-            "modal_function_snapshot_compat"
+scripts/run_snapshot_modal_evaluator.py-922-        ),
+scripts/run_snapshot_modal_evaluator.py:923:        "dataset_name": DATASET_NAME,
+scripts/run_snapshot_modal_evaluator.py-924-        "split": SPLIT,
+scripts/run_snapshot_modal_evaluator.py-925-        "instance_id": instance_id,
+scripts/run_snapshot_modal_evaluator.py-926-        "model_name_or_path": model_name,
+scripts/run_snapshot_modal_evaluator.py-927-        "swebench_commit": swebench_commit,
+scripts/run_snapshot_modal_evaluator.py-928-        "repository_setup_modified": True,
+scripts/run_snapshot_modal_evaluator.py-929-        "prediction_patch_modified": False,
+scripts/run_snapshot_modal_evaluator.py-930-        "test_patch_modified": False,
+scripts/run_snapshot_modal_evaluator.py-931-        "eval_script_modified": False,
+scripts/run_snapshot_modal_evaluator.py-932-        "grading_logic_modified": False,
+scripts/run_snapshot_modal_evaluator.py-933-        "remote_evaluation_eligible": True,
+--
+scripts/build_retrieval_pilot_manifest.py-428-        "selection": {
+scripts/build_retrieval_pilot_manifest.py-429-            "method": (
+scripts/build_retrieval_pilot_manifest.py-430-                "ascending SHA256 of "
+scripts/build_retrieval_pilot_manifest.py-431-                "'hrm-rag-retrieval-pilot-v1\\n'"
+scripts/build_retrieval_pilot_manifest.py-432-                " + instance_id"
+scripts/build_retrieval_pilot_manifest.py-433-            ),
+scripts/build_retrieval_pilot_manifest.py-434-            "pilot_size":
+scripts/build_retrieval_pilot_manifest.py-435-                args.pilot_size,
+scripts/build_retrieval_pilot_manifest.py-436-            "max_instances_per_repo":
+scripts/build_retrieval_pilot_manifest.py-437-                args.max_per_repo,
+scripts/build_retrieval_pilot_manifest.py:438:            "excluded_instance_ids":
+scripts/build_retrieval_pilot_manifest.py-439-                sorted(EXCLUDED_INSTANCE_IDS),
+scripts/build_retrieval_pilot_manifest.py-440-            "performance_independent":
+scripts/build_retrieval_pilot_manifest.py-441-                True,
+scripts/build_retrieval_pilot_manifest.py-442-            "gold_length_independent":
+scripts/build_retrieval_pilot_manifest.py-443-                True,
+scripts/build_retrieval_pilot_manifest.py-444-        },
+scripts/build_retrieval_pilot_manifest.py-445-        "instances": [
+scripts/build_retrieval_pilot_manifest.py-446-            {
+scripts/build_retrieval_pilot_manifest.py-447-                "pilot_index":
+scripts/build_retrieval_pilot_manifest.py-448-                    pilot_index,
+--
+scripts/build_pilot_snapshot_registry.py-627-                == "success"
+scripts/build_pilot_snapshot_registry.py-628-                for record in registry_records
+scripts/build_pilot_snapshot_registry.py-629-            ),
+scripts/build_pilot_snapshot_registry.py-630-        "failed_count":
+scripts/build_pilot_snapshot_registry.py-631-            len(failed_instances),
+scripts/build_pilot_snapshot_registry.py-632-        "all_success":
+scripts/build_pilot_snapshot_registry.py-633-            not failed_instances,
+scripts/build_pilot_snapshot_registry.py-634-        "failed_instances":
+scripts/build_pilot_snapshot_registry.py-635-            failed_instances,
+scripts/build_pilot_snapshot_registry.py-636-        "next_stage":
+scripts/build_pilot_snapshot_registry.py:637:            "batch_gold_canary",
+scripts/build_pilot_snapshot_registry.py-638-    }
+scripts/build_pilot_snapshot_registry.py-639-
+scripts/build_pilot_snapshot_registry.py-640-    summary_path = (
+scripts/build_pilot_snapshot_registry.py-641-        run_dir
+scripts/build_pilot_snapshot_registry.py-642-        / "snapshot_registry.summary.json"
+scripts/build_pilot_snapshot_registry.py-643-    )
+scripts/build_pilot_snapshot_registry.py-644-
+scripts/build_pilot_snapshot_registry.py-645-    summary_path.write_text(
+scripts/build_pilot_snapshot_registry.py-646-        json.dumps(
+scripts/build_pilot_snapshot_registry.py-647-            summary,
+--
+scripts/build_pilot_shallow_snapshot_registry.py-672-            len(failures),
+scripts/build_pilot_shallow_snapshot_registry.py-673-        "failed_instances":
+scripts/build_pilot_shallow_snapshot_registry.py-674-            failures,
+scripts/build_pilot_shallow_snapshot_registry.py-675-        "all_success":
+scripts/build_pilot_shallow_snapshot_registry.py-676-            not failures,
+scripts/build_pilot_shallow_snapshot_registry.py-677-        "registry_path":
+scripts/build_pilot_shallow_snapshot_registry.py-678-            str(registry_path),
+scripts/build_pilot_shallow_snapshot_registry.py-679-        "registry_sha256":
+scripts/build_pilot_shallow_snapshot_registry.py-680-            sha256_file(registry_path),
+scripts/build_pilot_shallow_snapshot_registry.py-681-        "next_stage":
+scripts/build_pilot_shallow_snapshot_registry.py:682:            "batch_gold_canary",
+scripts/build_pilot_shallow_snapshot_registry.py-683-    }
+scripts/build_pilot_shallow_snapshot_registry.py-684-
+scripts/build_pilot_shallow_snapshot_registry.py-685-    summary_path = (
+scripts/build_pilot_shallow_snapshot_registry.py-686-        run_dir
+scripts/build_pilot_shallow_snapshot_registry.py-687-        / "snapshot_registry.summary.json"
+scripts/build_pilot_shallow_snapshot_registry.py-688-    )
+scripts/build_pilot_shallow_snapshot_registry.py-689-
+scripts/build_pilot_shallow_snapshot_registry.py-690-    summary_path.write_text(
+scripts/build_pilot_shallow_snapshot_registry.py-691-        json.dumps(
+scripts/build_pilot_shallow_snapshot_registry.py-692-            summary,

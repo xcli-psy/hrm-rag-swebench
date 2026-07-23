@@ -1,0 +1,20 @@
+{
+  "schema_version": "shared_context_freeze_state.v1",
+  "created_at": "2026-07-22T15:44:04.122439+00:00",
+  "status": "policy_frozen_waiting_for_tokenizers",
+  "policy_path": "configs/shared_context/shared_context_policy.v1.json",
+  "policy_sha256": "91e89fbb86e3819bf87686bffe7425899b7a3826a5cd968dd45f57a97b620ee4",
+  "bm25_freeze_summary": "runs/bm25_pilot_freeze/bm25_freeze.summary.json",
+  "completed": [
+    "BM25 configuration frozen",
+    "BM25 retrieval artifacts frozen",
+    "shared context selection policy frozen"
+  ],
+  "remaining": [
+    "freeze formal CoT tokenizer",
+    "freeze HRM-Code tokenizer",
+    "implement joint-tokenizer whole-file packing",
+    "generate per-instance shared_context.txt",
+    "generate per-instance shared_context.json"
+  ]
+}

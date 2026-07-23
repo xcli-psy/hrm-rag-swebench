@@ -1,0 +1,811 @@
+{
+  "candidate_count": 823,
+  "diagnostic_k": 100,
+  "gold_path": "sympy/core/_print_helpers.py",
+  "gold_rank": 101,
+  "hits": [
+    {
+      "document_index": 28,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/release.py",
+      "rank": 1,
+      "score": 0.442310631275177
+    },
+    {
+      "document_index": 25,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/abc.py",
+      "rank": 2,
+      "score": 0.40756651759147644
+    },
+    {
+      "document_index": 37,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/algebras/__init__.py",
+      "rank": 3,
+      "score": 0.3928433954715729
+    },
+    {
+      "document_index": 428,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/__init__.py",
+      "rank": 4,
+      "score": 0.38572895526885986
+    },
+    {
+      "document_index": 202,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/__init__.py",
+      "rank": 5,
+      "score": 0.3848152458667755
+    },
+    {
+      "document_index": 754,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/handlers/__init__.py",
+      "rank": 6,
+      "score": 0.3833376169204712
+    },
+    {
+      "document_index": 463,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/deprecated/__init__.py",
+      "rank": 7,
+      "score": 0.38024240732192993
+    },
+    {
+      "document_index": 258,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/plotting/__init__.py",
+      "rank": 8,
+      "score": 0.37967514991760254
+    },
+    {
+      "document_index": 475,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/benchmarks/bench_basic.py",
+      "rank": 9,
+      "score": 0.3765155076980591
+    },
+    {
+      "document_index": 418,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/tensor/__init__.py",
+      "rank": 10,
+      "score": 0.37349244952201843
+    },
+    {
+      "document_index": 357,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/__init__.py",
+      "rank": 11,
+      "score": 0.3720415234565735
+    },
+    {
+      "document_index": 515,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/integrals/rubi/symbol.py",
+      "rank": 12,
+      "score": 0.37173163890838623
+    },
+    {
+      "document_index": 464,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/deprecated/class_registry.py",
+      "rank": 13,
+      "score": 0.366973340511322
+    },
+    {
+      "document_index": 112,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/cache.py",
+      "rank": 14,
+      "score": 0.3655332326889038
+    },
+    {
+      "document_index": 340,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sandbox/__init__.py",
+      "rank": 15,
+      "score": 0.36457303166389465
+    },
+    {
+      "document_index": 47,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/benchmarks/__init__.py",
+      "rank": 16,
+      "score": 0.3642033338546753
+    },
+    {
+      "document_index": 627,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/quantum/__init__.py",
+      "rank": 17,
+      "score": 0.36353838443756104
+    },
+    {
+      "document_index": 609,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/hep/__init__.py",
+      "rank": 18,
+      "score": 0.3578763008117676
+    },
+    {
+      "document_index": 472,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/benchmarks/__init__.py",
+      "rank": 19,
+      "score": 0.35731634497642517
+    },
+    {
+      "document_index": 699,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/plotting/pygletplot/plot_interval.py",
+      "rank": 20,
+      "score": 0.3563845157623291
+    },
+    {
+      "document_index": 539,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/logic/algorithms/__init__.py",
+      "rank": 21,
+      "score": 0.3535470962524414
+    },
+    {
+      "document_index": 27,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/galgebra.py",
+      "rank": 22,
+      "score": 0.35347795486450195
+    },
+    {
+      "document_index": 507,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/functions/special/benchmarks/__init__.py",
+      "rank": 23,
+      "score": 0.35244297981262207
+    },
+    {
+      "document_index": 765,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/solvers/diophantine/__init__.py",
+      "rank": 24,
+      "score": 0.3508557081222534
+    },
+    {
+      "document_index": 56,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/categories/__init__.py",
+      "rank": 25,
+      "score": 0.3507421910762787
+    },
+    {
+      "document_index": 356,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/series/series_class.py",
+      "rank": 26,
+      "score": 0.35011082887649536
+    },
+    {
+      "document_index": 490,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/functions/special/__init__.py",
+      "rank": 27,
+      "score": 0.34876394271850586
+    },
+    {
+      "document_index": 115,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/core.py",
+      "rank": 28,
+      "score": 0.3473787307739258
+    },
+    {
+      "document_index": 545,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/benchmarks/__init__.py",
+      "rank": 29,
+      "score": 0.34733346104621887
+    },
+    {
+      "document_index": 552,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/determinant.py",
+      "rank": 30,
+      "score": 0.3472127318382263
+    },
+    {
+      "document_index": 437,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/magic.py",
+      "rank": 31,
+      "score": 0.34664779901504517
+    },
+    {
+      "document_index": 594,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/autolev/test-examples/ruletest6.py",
+      "rank": 32,
+      "score": 0.345636785030365
+    },
+    {
+      "document_index": 751,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/series/benchmarks/__init__.py",
+      "rank": 33,
+      "score": 0.3449552059173584
+    },
+    {
+      "document_index": 553,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/diagonal.py",
+      "rank": 34,
+      "score": 0.34486156702041626
+    },
+    {
+      "document_index": 248,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/__init__.py",
+      "rank": 35,
+      "score": 0.3405766189098358
+    },
+    {
+      "document_index": 59,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/codegen/__init__.py",
+      "rank": 36,
+      "score": 0.33970317244529724
+    },
+    {
+      "document_index": 559,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/inverse.py",
+      "rank": 37,
+      "score": 0.3389659523963928
+    },
+    {
+      "document_index": 224,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/multipledispatch/core.py",
+      "rank": 38,
+      "score": 0.3369929790496826
+    },
+    {
+      "document_index": 761,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/handlers/power.py",
+      "rank": 39,
+      "score": 0.33673229813575745
+    },
+    {
+      "document_index": 712,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/polys/benchmarks/__init__.py",
+      "rank": 40,
+      "score": 0.3353157639503479
+    },
+    {
+      "document_index": 595,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/autolev/test-examples/ruletest7.py",
+      "rank": 41,
+      "score": 0.3340623080730438
+    },
+    {
+      "document_index": 133,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/singleton.py",
+      "rank": 42,
+      "score": 0.33327487111091614
+    },
+    {
+      "document_index": 590,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/autolev/test-examples/ruletest2.py",
+      "rank": 43,
+      "score": 0.33156344294548035
+    },
+    {
+      "document_index": 582,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/autolev/_antlr/__init__.py",
+      "rank": 44,
+      "score": 0.3299427926540375
+    },
+    {
+      "document_index": 569,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/trace.py",
+      "rank": 45,
+      "score": 0.32913506031036377
+    },
+    {
+      "document_index": 227,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/ntheory/__init__.py",
+      "rank": 46,
+      "score": 0.3285784125328064
+    },
+    {
+      "document_index": 677,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/units/definitions/dimension_definitions.py",
+      "rank": 47,
+      "score": 0.32592451572418213
+    },
+    {
+      "document_index": 403,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/stats/random_matrix.py",
+      "rank": 48,
+      "score": 0.3243423104286194
+    },
+    {
+      "document_index": 29,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/this.py",
+      "rank": 49,
+      "score": 0.3234466016292572
+    },
+    {
+      "document_index": 42,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/assumptions/assume.py",
+      "rank": 50,
+      "score": 0.3225824236869812
+    },
+    {
+      "document_index": 763,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/solvers/benchmarks/__init__.py",
+      "rank": 51,
+      "score": 0.3215370178222656
+    },
+    {
+      "document_index": 75,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/combinatorics/__init__.py",
+      "rank": 52,
+      "score": 0.3215036690235138
+    },
+    {
+      "document_index": 105,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/__init__.py",
+      "rank": 53,
+      "score": 0.3213084936141968
+    },
+    {
+      "document_index": 460,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/vector/point.py",
+      "rank": 54,
+      "score": 0.32063278555870056
+    },
+    {
+      "document_index": 505,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/functions/elementary/benchmarks/__init__.py",
+      "rank": 55,
+      "score": 0.31948569416999817
+    },
+    {
+      "document_index": 547,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/__init__.py",
+      "rank": 56,
+      "score": 0.31942352652549744
+    },
+    {
+      "document_index": 331,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/printing/python.py",
+      "rank": 57,
+      "score": 0.3180340826511383
+    },
+    {
+      "document_index": 262,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/plotting/textplot.py",
+      "rank": 58,
+      "score": 0.3177464008331299
+    },
+    {
+      "document_index": 692,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/plotting/pygletplot/plot_object.py",
+      "rank": 59,
+      "score": 0.3168239891529083
+    },
+    {
+      "document_index": 598,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/autolev/test-examples/pydy-example-repo/chaos_pendulum.py",
+      "rank": 60,
+      "score": 0.31586673855781555
+    },
+    {
+      "document_index": 666,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/units/unitsystem.py",
+      "rank": 61,
+      "score": 0.31564369797706604
+    },
+    {
+      "document_index": 760,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/handlers/mul.py",
+      "rank": 62,
+      "score": 0.3149678409099579
+    },
+    {
+      "document_index": 449,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/vector/__init__.py",
+      "rank": 63,
+      "score": 0.31435513496398926
+    },
+    {
+      "document_index": 566,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/sets.py",
+      "rank": 64,
+      "score": 0.31357938051223755
+    },
+    {
+      "document_index": 820,
+      "kind": "file",
+      "metadata": {},
+      "path": "examples/intermediate/sample.py",
+      "rank": 65,
+      "score": 0.31310269236564636
+    },
+    {
+      "document_index": 311,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/printing/cxxcode.py",
+      "rank": 66,
+      "score": 0.31309041380882263
+    },
+    {
+      "document_index": 686,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/plotting/intervalmath/__init__.py",
+      "rank": 67,
+      "score": 0.31254351139068604
+    },
+    {
+      "document_index": 574,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/c/__init__.py",
+      "rank": 68,
+      "score": 0.311737060546875
+    },
+    {
+      "document_index": 745,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/polys/domains/ring.py",
+      "rank": 69,
+      "score": 0.3117275536060333
+    },
+    {
+      "document_index": 705,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/plotting/pygletplot/plot_window.py",
+      "rank": 70,
+      "score": 0.3113647401332855
+    },
+    {
+      "document_index": 446,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/source.py",
+      "rank": 71,
+      "score": 0.31130102276802063
+    },
+    {
+      "document_index": 783,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/tensor/array/sparse_ndim_array.py",
+      "rank": 72,
+      "score": 0.3109990358352661
+    },
+    {
+      "document_index": 509,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/integrals/benchmarks/__init__.py",
+      "rank": 73,
+      "score": 0.3106476068496704
+    },
+    {
+      "document_index": 461,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/vector/scalar.py",
+      "rank": 74,
+      "score": 0.3105281591415405
+    },
+    {
+      "document_index": 556,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/fourier.py",
+      "rank": 75,
+      "score": 0.3090837299823761
+    },
+    {
+      "document_index": 784,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/_compilation/__init__.py",
+      "rank": 76,
+      "score": 0.3072098195552826
+    },
+    {
+      "document_index": 759,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/handlers/issubset.py",
+      "rank": 77,
+      "score": 0.30471354722976685
+    },
+    {
+      "document_index": 441,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/pkgdata.py",
+      "rank": 78,
+      "score": 0.3034094572067261
+    },
+    {
+      "document_index": 342,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/series/__init__.py",
+      "rank": 79,
+      "score": 0.3031713366508484
+    },
+    {
+      "document_index": 137,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/crypto/__init__.py",
+      "rank": 80,
+      "score": 0.30306175351142883
+    },
+    {
+      "document_index": 679,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/units/systems/__init__.py",
+      "rank": 81,
+      "score": 0.3020159900188446
+    },
+    {
+      "document_index": 149,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/geometry/__init__.py",
+      "rank": 82,
+      "score": 0.3013928234577179
+    },
+    {
+      "document_index": 314,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/printing/fcode.py",
+      "rank": 83,
+      "score": 0.3012794852256775
+    },
+    {
+      "document_index": 442,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/pytest.py",
+      "rank": 84,
+      "score": 0.3011600971221924
+    },
+    {
+      "document_index": 136,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/trace.py",
+      "rank": 85,
+      "score": 0.30063340067863464
+    },
+    {
+      "document_index": 668,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/vector/__init__.py",
+      "rank": 86,
+      "score": 0.30032095313072205
+    },
+    {
+      "document_index": 129,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/core/parameters.py",
+      "rank": 87,
+      "score": 0.2994641661643982
+    },
+    {
+      "document_index": 576,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/parsing/fortran/__init__.py",
+      "rank": 88,
+      "score": 0.29839974641799927
+    },
+    {
+      "document_index": 611,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/physics/mechanics/__init__.py",
+      "rank": 89,
+      "score": 0.29776233434677124
+    },
+    {
+      "document_index": 142,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/discrete/__init__.py",
+      "rank": 90,
+      "score": 0.29742231965065
+    },
+    {
+      "document_index": 222,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/multipledispatch/__init__.py",
+      "rank": 91,
+      "score": 0.29658979177474976
+    },
+    {
+      "document_index": 724,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/polys/domains/field.py",
+      "rank": 92,
+      "score": 0.29653728008270264
+    },
+    {
+      "document_index": 570,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/transpose.py",
+      "rank": 93,
+      "score": 0.296035498380661
+    },
+    {
+      "document_index": 362,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/powerset.py",
+      "rank": 94,
+      "score": 0.2951437830924988
+    },
+    {
+      "document_index": 381,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/solvers/__init__.py",
+      "rank": 95,
+      "score": 0.2943285405635834
+    },
+    {
+      "document_index": 359,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/sets/contains.py",
+      "rank": 96,
+      "score": 0.2939063310623169
+    },
+    {
+      "document_index": 543,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/logic/utilities/__init__.py",
+      "rank": 97,
+      "score": 0.29372715950012207
+    },
+    {
+      "document_index": 452,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/vector/deloperator.py",
+      "rank": 98,
+      "score": 0.29363948106765747
+    },
+    {
+      "document_index": 444,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/utilities/randtest.py",
+      "rank": 99,
+      "score": 0.29342228174209595
+    },
+    {
+      "document_index": 557,
+      "kind": "file",
+      "metadata": {},
+      "path": "sympy/matrices/expressions/funcmatrix.py",
+      "rank": 100,
+      "score": 0.2930944561958313
+    }
+  ],
+  "instance_id": "sympy__sympy-20590",
+  "retriever_name": "coderankembed",
+  "schema_version": "coderankembed_ranking.v1"
+}

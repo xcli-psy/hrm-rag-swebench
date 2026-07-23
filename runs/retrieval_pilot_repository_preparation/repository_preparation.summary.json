@@ -1,0 +1,44 @@
+{
+  "schema_version": "retrieval_pilot_repository_summary.v1",
+  "created_at": "2026-07-22T13:51:37.151321+00:00",
+  "safe_manifest": "data/swebench_verified_retrieval_pilot/pilot_instances.safe.jsonl",
+  "safe_manifest_sha256": "3727ad0f937b58d72b0726350b652cafe216f2635f9fc02be4e47c501452fefd",
+  "target_root": "repos/retrieval_pilot",
+  "instance_count": 5,
+  "ready_count": 5,
+  "failed_or_blocked_count": 0,
+  "all_ready": true,
+  "repository_manifest": "runs/retrieval_pilot_repository_preparation/repository_preparation.jsonl",
+  "instances": [
+    {
+      "instance_id": "matplotlib__matplotlib-26466",
+      "status": "ready",
+      "preparation_method": "github_exact_commit_fetch",
+      "target_dir": "repos/retrieval_pilot/matplotlib__matplotlib-26466"
+    },
+    {
+      "instance_id": "sympy__sympy-13852",
+      "status": "ready",
+      "preparation_method": "local_detached_worktree",
+      "target_dir": "repos/retrieval_pilot/sympy__sympy-13852"
+    },
+    {
+      "instance_id": "django__django-15863",
+      "status": "ready",
+      "preparation_method": "github_exact_commit_fetch",
+      "target_dir": "repos/retrieval_pilot/django__django-15863"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10051",
+      "status": "ready",
+      "preparation_method": "github_exact_commit_fetch",
+      "target_dir": "repos/retrieval_pilot/pytest-dev__pytest-10051"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9658",
+      "status": "ready",
+      "preparation_method": "github_exact_commit_fetch",
+      "target_dir": "repos/retrieval_pilot/sphinx-doc__sphinx-9658"
+    }
+  ]
+}
