@@ -103,3 +103,18 @@
 - BM25 vs CodeRankEmbed；
 - Hybrid / Jina / chunk retrieval；
 - Reranker。
+
+<!-- BEGIN PUBLIC HANDOFF STATUS -->
+## 公开交接状态（2026-07-23）
+
+当前 readiness audit：
+
+- safe manifest：5/5；
+- snapshot registry：5/5；
+- repository snapshots：5/5；
+- frozen BM25 retrieval：5/5；
+- `TRANSFER_READY=true`；
+- `FORMAL_READY=false`。
+
+正式实验仍缺少固定 revision 的 SWE-bench Verified 数据快照、HRM checkpoint、最终 shared context 和可用 GPU。详细步骤见 `docs/HANDOFF.md`。
+<!-- END PUBLIC HANDOFF STATUS -->

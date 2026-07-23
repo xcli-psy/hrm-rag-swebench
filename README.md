@@ -54,3 +54,19 @@ python scripts/verify_delivery.py --project-root .
 检索阶段只能读取 retrieval-safe manifest。官方 gold patch、test patch、gold paths 和测试列表只能在 evaluator 阶段读取。
 
 GitHub 仅保存代码、配置、文档和轻量元数据；模型、缓存、完整仓库副本、索引及其他大文件单独迁移。
+
+<!-- BEGIN PUBLIC HANDOFF -->
+## 公开交接
+
+项目公开交接说明见 [`docs/HANDOFF.md`](docs/HANDOFF.md)。
+
+当前部分 Artifact：
+
+- Release：`artifacts-49bf983-partial-20260723`
+- 基线提交：`49bf983f77cf8acffd23d12d3268f035389d6fb8`
+- SHA256：`42e4dc427b9ea16dfe6aed4001efa1b8843195d022a2f606962b02646a70c870`
+
+恢复后运行 `python scripts/audit_pilot_readiness.py --project-root .`。
+
+`TRANSFER_READY=true` 表示现有 5 实例 pilot 材料交付完整，不代表正式模型实验已经就绪。
+<!-- END PUBLIC HANDOFF -->
